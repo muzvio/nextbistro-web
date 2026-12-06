@@ -6,198 +6,153 @@
       "menupont": "Előételek",
       "cim": "Elő",
       "cim_kiemelt": "ételek",
-      "megjegyzes": "",
       "ket_oszlop": false,
       "tetelek": [
         {
-          "nev": "Next hideg ízelítő",
+          "nev": "Next hideg ízelíto",
           "vega": false,
           "ar": "7.990 Ft",
-          "kategoria": "",
           "leiras": "Kacsamáj-brûlée, hideg hátszín, füstölt marhanyelv, érlelt sonka, comté, tepertőkrém, zakuszka",
-          "angol": "Next cold appetizer — duck liver brûlée, cold sirloin, smoked beef tongue, cured ham, comté, crackling spread, zacusca",
-          "feltetek": []
+          "angol": "Next cold appetizer — duck liver brûlée, cold sirloin, smoked beef tongue, cured ham, comté, crackling spread, zacusca"
         },
         {
           "nev": "Fűszeres velőkrém, csülökcarpaccio",
           "vega": false,
           "ar": "3.690 Ft",
-          "kategoria": "",
           "leiras": "Hagymakrém, kovászos pirítós",
-          "angol": "Spiced bone marrow spread, pork knuckle carpaccio, onion cream, sourdough toast",
-          "feltetek": []
+          "angol": "Spiced bone marrow spread, pork knuckle carpaccio, onion cream, sourdough toast"
         },
         {
           "nev": "Citrusokban marinált friss vörös tonhal",
           "vega": false,
           "ar": "4.590 Ft",
-          "kategoria": "",
           "leiras": "Ananász, chili, kalamansi citrom, koriander",
-          "angol": "Citrus-cured fresh red tuna, pineapple, chili, calamansi lime, coriander",
-          "feltetek": []
+          "angol": "Citrus-cured fresh red tuna, pineapple, chili, calamansi lime, coriander"
         },
         {
           "nev": "Angus bélszín tatár",
           "vega": false,
           "ar": "6.790 Ft",
-          "kategoria": "",
           "leiras": "Mustáros krémsajt, zöldségek, kovászos kenyér",
-          "angol": "Angus filet mignon tartare, cream cheese, vegetables, sourdough bread",
-          "feltetek": []
+          "angol": "Angus filet mignon tartare, cream cheese, vegetables, sourdough bread"
         }
-      ],
-      "zaro_megjegyzes": "",
-      "alblokkok": []
+      ]
     },
     {
       "id": "leves",
       "menupont": "Levesek & saláták",
       "cim": "Levesek ",
       "cim_kiemelt": "& saláták",
-      "megjegyzes": "",
       "ket_oszlop": false,
       "tetelek": [
         {
           "nev": "Next orjaleves",
           "vega": false,
           "ar": "3.690 Ft",
-          "kategoria": "",
           "leiras": "Sült császár, daragaluska, zöldségek",
-          "angol": "Next pork bone soup, roasted pork belly, semolina dumplings, vegetables",
-          "feltetek": []
+          "angol": "Next pork bone soup, roasted pork belly, semolina dumplings, vegetables"
         },
         {
           "nev": "Gulyásleves",
           "vega": false,
           "ar": "3.990 Ft",
-          "kategoria": "",
           "leiras": "Marha pofahús, roppanós zöldségek, kovászos kenyér",
-          "angol": "Goulash soup, beef cheek, root vegetables, sourdough bread",
-          "feltetek": []
+          "angol": "Goulash soup, beef cheek, root vegetables, sourdough bread"
         },
         {
           "nev": "Grillezett gomolya",
           "vega": false,
           "ar": "3.890 Ft",
-          "kategoria": "",
           "leiras": "Karamellizált pekándió, fügés lilahagymalekvár, madársaláta",
-          "angol": "Grilled gomolya cheese, caramelised pecans, fig and red onion jam, lamb's lettuce",
-          "feltetek": []
+          "angol": "Grilled gomolya cheese, caramelised pecans, fig and red onion jam, lamb's lettuce"
         },
         {
           "nev": "Gourmet saláta",
           "vega": false,
           "ar": "4.590 Ft",
-          "kategoria": "",
           "leiras": "Leveles zöldsaláták, avokádó, sült cékla, kesudió, vérnarancs-dresszing, quinoaropogós — kiegészíthető: grillezett csirkemell (+1.990 Ft), grillezett kecskesajt (+2.690 Ft), fokhagymás garnéla, 4 db (+3.190 Ft)",
-          "angol": "Gourmet salad — leafy greens, avocado, roasted beetroot, cashews, blood orange dressing, crispy quinoa; add grilled chicken breast, grilled goat cheese or garlic shrimps",
-          "feltetek": []
+          "angol": "Gourmet salad — leafy greens, avocado, roasted beetroot, cashews, blood orange dressing, crispy quinoa; add grilled chicken breast, grilled goat cheese or garlic shrimps"
         }
-      ],
-      "zaro_megjegyzes": "",
-      "alblokkok": []
+      ]
     },
     {
       "id": "foetel",
       "menupont": "Főételek",
       "cim": "Fő",
       "cim_kiemelt": "ételek",
-      "megjegyzes": "",
       "ket_oszlop": false,
       "tetelek": [
         {
           "nev": "Lazacfilé zöldfűszeres vajjal sütve",
           "vega": false,
           "ar": "7.990 Ft",
-          "kategoria": "",
           "leiras": "Sült karfiolkrém, bébispenót, kalamansi citrom",
-          "angol": "Salmon fillet baked with herb butter, roasted cauliflower cream, baby spinach, calamansi lime",
-          "feltetek": []
+          "angol": "Salmon fillet baked with herb butter, roasted cauliflower cream, baby spinach, calamansi lime"
         },
         {
           "nev": "Serpenyőben sült kacsamell",
           "vega": false,
           "ar": "7.490 Ft",
-          "kategoria": "",
           "leiras": "Sütőtökös gnocchi, gránátalma, pak choi",
-          "angol": "Pan-seared duck breast, pumpkin gnocchi, pomegranate, pak choi",
-          "feltetek": []
+          "angol": "Pan-seared duck breast, pumpkin gnocchi, pomegranate, pak choi"
         },
         {
           "nev": "Céklás ravioli",
           "vega": true,
           "ar": "5.290 Ft",
-          "kategoria": "",
           "leiras": "Rukkolapesztó, céklasalsa, parmezánmártás — kiegészíthető: grillezett csirkemell (+1.990 Ft), grillezett kecskesajt (+2.690 Ft), fokhagymás garnéla, 4 db (+3.190 Ft)",
-          "angol": "Beetroot ravioli, arugula pesto, beetroot salsa, parmesan sauce",
-          "feltetek": []
+          "angol": "Beetroot ravioli, arugula pesto, beetroot salsa, parmesan sauce"
         },
         {
           "nev": "Kakukkfüves vajjal sült csirkemell",
           "vega": false,
           "ar": "6.290 Ft",
-          "kategoria": "",
           "leiras": "Édesburgonya gratin, sült vadbrokkoli, mandula",
-          "angol": "Chicken breast with thyme butter, sweet potato gratin, roasted broccoli, almonds",
-          "feltetek": []
+          "angol": "Chicken breast with thyme butter, sweet potato gratin, roasted broccoli, almonds"
         },
         {
           "nev": "Pankó morzsában sült sertésszűz",
           "vega": false,
           "ar": "6.290 Ft",
-          "kategoria": "",
           "leiras": "Parázsburgonya, BBQ hagyma, gyömbéres uborkasaláta",
-          "angol": "Panko-crusted pork tenderloin, ember-roasted potatoes, BBQ onions, ginger cucumber salad",
-          "feltetek": []
+          "angol": "Panko-crusted pork tenderloin, ember-roasted potatoes, BBQ onions, ginger cucumber salad"
         },
         {
           "nev": "Borjúmáj „hentes módra”",
           "vega": false,
           "ar": "6.990 Ft",
-          "kategoria": "",
           "leiras": "Mangalica sonka, tört burgonya, mustáros hagymakrém, chimichurri",
-          "angol": "Veal liver, mangalica ham, crushed potatoes, mustard-onion cream, chimichurri",
-          "feltetek": []
+          "angol": "Veal liver, mangalica ham, crushed potatoes, mustard-onion cream, chimichurri"
         },
         {
           "nev": "Malacpofa „brassói”",
           "vega": false,
           "ar": "6.590 Ft",
-          "kategoria": "",
           "leiras": "Füstölt szalonna, parázsburgonya, zöldborsó, feketefokhagymás jus",
-          "angol": "Brasov-style pig cheeks, smoked bacon, ember-roasted potatoes, green peas, black garlic jus",
-          "feltetek": []
+          "angol": "Brasov-style pig cheeks, smoked bacon, ember-roasted potatoes, green peas, black garlic jus"
         },
         {
           "nev": "Vörösboros szarvasragu",
           "vega": false,
           "ar": "7.490 Ft",
-          "kategoria": "",
           "leiras": "Vargányás szalvétagombóc, áfonya, szilvaketchup",
-          "angol": "Red wine venison stew, porcini bread dumplings, cranberries, plum ketchup",
-          "feltetek": []
+          "angol": "Red wine venison stew, porcini bread dumplings, cranberries, plum ketchup"
         },
         {
           "nev": "BBQ sertésoldalas",
           "vega": false,
           "ar": "6.590 Ft",
-          "kategoria": "",
           "leiras": "Cheddaros burgonya, paradicsom salsa",
-          "angol": "BBQ pork ribs, cheddar potatoes, tomato salsa",
-          "feltetek": []
+          "angol": "BBQ pork ribs, cheddar potatoes, tomato salsa"
         },
         {
           "nev": "Angus burger",
           "vega": false,
           "ar": "6.590 Ft",
-          "kategoria": "",
           "leiras": "Fűszeres burgonya, coleslaw",
-          "angol": "Angus burger, spicy baked potatoes, coleslaw",
-          "feltetek": []
+          "angol": "Angus burger, spicy baked potatoes, coleslaw"
         }
-      ],
-      "zaro_megjegyzes": "",
-      "alblokkok": []
+      ]
     },
     {
       "id": "steak",
@@ -211,121 +166,86 @@
           "nev": "Angus bélszín — 220 g",
           "vega": false,
           "ar": "14.990 Ft",
-          "kategoria": "",
-          "leiras": "",
-          "angol": "Angus filet mignon",
-          "feltetek": []
+          "angol": "Angus filet mignon"
         },
         {
           "nev": "Angus hátszín",
           "vega": false,
           "ar": "4.990 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "",
-          "angol": "Angus sirloin",
-          "feltetek": []
+          "angol": "Angus sirloin"
         },
         {
           "nev": "Wagyu ribeye — Ausztrália",
           "vega": false,
           "ar": "13.990 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "Japán genetika, ausztrál szakértelem: hálószerű márványozottság, vajas-diós ízjegyek",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Japán genetika, ausztrál szakértelem: hálószerű márványozottság, vajas-diós ízjegyek"
         },
         {
           "nev": "Wagyu flank steak — Ausztrália",
           "vega": false,
           "ar": "9.990 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "Erőteljes, mély marhaíz, a márványozottságtól porhanyós — szeletelve tálaljuk",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Erőteljes, mély marhaíz, a márványozottságtól porhanyós — szeletelve tálaljuk"
         },
         {
           "nev": "Wagyu Stefánia (flat iron) — Ausztrália",
           "vega": false,
           "ar": "7.490 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "A lapocka legpuhább, letisztított része — szaftos, mély, telt ízvilág",
-          "angol": "",
-          "feltetek": []
+          "leiras": "A lapocka legpuhább, letisztított része — szaftos, mély, telt ízvilág"
         },
         {
           "nev": "Angus ribeye — Creekstone, USA",
           "vega": false,
           "ar": "7.390 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "Gabonás takarmányozás, sűrű márványozottság — vajpuha állag, édeskés, telt íz",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Gabonás takarmányozás, sűrű márványozottság — vajpuha állag, édeskés, telt íz"
         },
         {
           "nev": "Angus ribeye — Uruguay",
           "vega": false,
           "ar": "5.490 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "Tiszta, markáns marhaíz, egyenletesen eloszló, finom zsírszemcsék",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Tiszta, markáns marhaíz, egyenletesen eloszló, finom zsírszemcsék"
         },
         {
           "nev": "Angus Prime ribeye — Hortobágy",
           "vega": false,
           "ar": "5.490 Ft / 100 g",
-          "kategoria": "",
-          "leiras": "Pusztai mikroklímán nevelt hazai fekete angus, Prime besorolás — kb. 1 kg / darab",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Pusztai mikroklímán nevelt hazai fekete angus, Prime besorolás — kb. 1 kg / darab"
         }
-      ],
-      "zaro_megjegyzes": "",
-      "alblokkok": []
+      ]
     },
     {
       "id": "desszert",
       "menupont": "Desszertek",
       "cim": "Desszer",
       "cim_kiemelt": "tek",
-      "megjegyzes": "",
       "ket_oszlop": false,
       "tetelek": [
         {
           "nev": "Túrógombóc",
           "vega": false,
           "ar": "3.290 Ft",
-          "kategoria": "",
           "leiras": "Csepegtetett tejföl, pirított pankó morzsa, fahéjas porcukor",
-          "angol": "Cottage cheese dumpling, cinnamon fresh sour cream",
-          "feltetek": []
+          "angol": "Cottage cheese dumpling, cinnamon fresh sour cream"
         },
         {
           "nev": "Csokoládéfelfújt",
           "vega": false,
           "ar": "3.590 Ft",
-          "kategoria": "",
           "leiras": "Sós karamell fagylalt, feketeribizlikrém",
-          "angol": "Chocolate fondant, salted caramel ice cream, blackcurrant cream",
-          "feltetek": []
+          "angol": "Chocolate fondant, salted caramel ice cream, blackcurrant cream"
         },
         {
           "nev": "Sült sajttorta",
           "vega": false,
           "ar": "3.290 Ft",
-          "kategoria": "",
           "leiras": "Kandírozott narancs, mandulás kekszmorzsa, mangó sorbet",
-          "angol": "Baked cheesecake, candied orange, almond biscuit crumbs, mango sorbet",
-          "feltetek": []
+          "angol": "Baked cheesecake, candied orange, almond biscuit crumbs, mango sorbet"
         },
         {
           "nev": "Aranygaluska",
           "vega": false,
           "ar": "3.290 Ft",
-          "kategoria": "",
           "leiras": "Madártej, sárgabarackkrém",
-          "angol": "Golden dumpling, vanilla custard, apricot cream",
-          "feltetek": []
+          "angol": "Golden dumpling, vanilla custard, apricot cream"
         }
       ],
       "zaro_megjegyzes": "Emellett választható házi készítésű sütemények a kávézó kínálatából.",
@@ -338,64 +258,37 @@
               "nev": "Greycow pálinka — választható ízekkel",
               "vega": false,
               "ar": "1.290 Ft / 2 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "Greycow Hungarian fruit brandy, optional flavors",
-              "feltetek": []
+              "angol": "Greycow Hungarian fruit brandy, optional flavors"
             },
             {
               "nev": "Unicum Trezor XO",
               "vega": false,
-              "ar": "3.495 Ft / 2 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "",
-              "feltetek": []
+              "ar": "3.495 Ft / 2 cl"
             },
             {
               "nev": "Unicum Riserva",
               "vega": false,
-              "ar": "1.245 Ft / 2 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "",
-              "feltetek": []
+              "ar": "1.245 Ft / 2 cl"
             },
             {
               "nev": "Matusalem Rum Grand Reserva 23Y",
               "vega": false,
-              "ar": "5.995 Ft / 2 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "",
-              "feltetek": []
+              "ar": "5.995 Ft / 2 cl"
             },
             {
               "nev": "Eminente Rum Reserva 7Y",
               "vega": false,
-              "ar": "1.495 Ft / 2 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "",
-              "feltetek": []
+              "ar": "1.495 Ft / 2 cl"
             },
             {
               "nev": "Hennessy XO Cognac",
               "vega": false,
-              "ar": "2.495 Ft / 2 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "",
-              "feltetek": []
+              "ar": "2.495 Ft / 2 cl"
             },
             {
               "nev": "Bailey’s",
               "vega": false,
-              "ar": "1.690 Ft / 4 cl",
-              "kategoria": "",
-              "leiras": "",
-              "angol": "",
-              "feltetek": []
+              "ar": "1.690 Ft / 4 cl"
             }
           ],
           "zaro_megjegyzes": "Kávé & tea: espresso · macchiato · cappuccino · Irish coffee · matcha latte · tea (mate-matcha, acai-málna)"
@@ -414,50 +307,31 @@
           "nev": "Húsleves",
           "vega": false,
           "ar": "2.690 Ft",
-          "kategoria": "",
-          "leiras": "Csigatészta, zöldségek",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Csigatészta, zöldségek"
         },
         {
           "nev": "Házi metélt bolognai raguval",
           "vega": false,
-          "ar": "3.590 Ft",
-          "kategoria": "",
-          "leiras": "",
-          "angol": "",
-          "feltetek": []
+          "ar": "3.590 Ft"
         },
         {
           "nev": "Pizza Margherita",
           "vega": false,
-          "ar": "3.490 Ft",
-          "kategoria": "",
-          "leiras": "",
-          "angol": "",
-          "feltetek": []
+          "ar": "3.490 Ft"
         },
         {
           "nev": "Sajtos csirke nuggets",
           "vega": false,
           "ar": "3.590 Ft",
-          "kategoria": "",
-          "leiras": "Sült burgonyával",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Sült burgonyával"
         },
         {
           "nev": "Amerikai palacsinta",
           "vega": false,
           "ar": "2.990 Ft",
-          "kategoria": "",
-          "leiras": "Nutella, tejszínhab",
-          "angol": "",
-          "feltetek": []
+          "leiras": "Nutella, tejszínhab"
         }
-      ],
-      "zaro_megjegyzes": "",
-      "alblokkok": []
+      ]
     }
   ]
 }
