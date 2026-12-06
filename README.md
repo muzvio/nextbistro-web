@@ -28,6 +28,10 @@ A Next Bistro weboldala. Statikus oldal, amely a GitHub Pagesen fut, és egy adm
 
 A schema.org adatok (JSON-LD), az `llms.txt` és a `sitemap.xml` dátumai is a menüadatokból készülnek. Ezeket nem kell külön frissíteni.
 
+## Átmeneti időszak (amíg a nextbistro.hu a Netlifyról fut)
+
+A tartalom egyetlen forrása ez a repó. Menücsere után az `npm run build` paranccsal kell élesre építeni (SITE_MODE nélkül), majd a `_site` mappa tartalmát a megszokott módon fel kell tölteni a Netlifyra. A `netlify.toml` is az építés része. Az átirányításai a PDF-célokat az adatfájlokból veszik, ezért ott nem kell semmit kézzel átírni.
+
 ## Fejlesztőknek
 
 ```bash

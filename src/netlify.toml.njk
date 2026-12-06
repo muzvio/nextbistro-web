@@ -1,0 +1,128 @@
+---
+permalink: /netlify.toml
+eleventyExcludeFromCollections: true
+---
+# Csak az átmeneti időszakra kell: amíg a nextbistro.hu a Netlifyról fut, az
+# innen épített oldalt töltjük fel oda. A GitHub Pages ezt a fájlt figyelmen
+# kívül hagyja (ott a 404.html végzi az átirányításokat).
+[build]
+  publish = "."
+
+# Webmail: a régi szerveren élő felület a saját aldomainjére költözik
+# (webmail.nextbistro.hu — Csabi veszi fel a DNS-be, a régi szerver IP-jével).
+# Ez a két szabály a megszokott /webmail útvonalat irányítja át oda, hogy a
+# könyvjelzők és a beidegződések ne törjenek el a domain-átállás után.
+[[redirects]]
+  from = "/webmail"
+  to = "https://webmail.nextbistro.hu"
+  status = 301
+
+[[redirects]]
+  from = "/webmail/*"
+  to = "https://webmail.nextbistro.hu/:splat"
+  status = 301
+
+# ---------------------------------------------------------------------------
+# RÉGI WORDPRESS ÚTVONALAK — 301
+# A Google indexében és a 2022-es Ads-eszközökben ezek az URL-ek élnek. 404
+# helyett a legközelebbi új oldalra visznek, így az index és a sitelinkek is
+# gyorsabban cserélődnek. Új 404-et a Search Console alapján ide kell felvenni.
+# ---------------------------------------------------------------------------
+[[redirects]]
+  from = "/napi-menu-ajanlat/*"
+  to = "/#menu"
+  status = 301
+
+[[redirects]]
+  from = "/kapcsolat/*"
+  to = "/#kapcsolat"
+  status = 301
+
+[[redirects]]
+  from = "/etlap/*"
+  to = "/etlap.html"
+  status = 301
+
+[[redirects]]
+  from = "/itallap*"
+  to = "/borlap.html"
+  status = 301
+
+# A régi angol nyelvi ág megszűnt: az új oldalon a nyelvváltás JS-alapú.
+[[redirects]]
+  from = "/en/menu/*"
+  to = "/etlap.html"
+  status = 301
+
+[[redirects]]
+  from = "/en/daily-lunch/*"
+  to = "/#menu"
+  status = 301
+
+[[redirects]]
+  from = "/en/contact/*"
+  to = "/#kapcsolat"
+  status = 301
+
+[[redirects]]
+  from = "/en/*"
+  to = "/"
+  status = 301
+
+# WordPress médiatár: a régi étlap-PDF-ek a mostani étlapra mennek, minden
+# egyéb feltöltés a főoldalra.
+[[redirects]]
+  from = "/wp-content/uploads/*.pdf"
+  to = "/etlap.html"
+  status = 301
+
+[[redirects]]
+  from = "/wp-content/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/"
+  status = 301
+
+# Ajándékutalvány — a régi WordPress-oldalon más útvonalon élhetett.
+# Ha a Search Console 404-et mutat rá, a mintát itt kell bővíteni.
+[[redirects]]
+  from = "/ajandekutalvany/*"
+  to = "/ajandekutalvany.html"
+  status = 301
+
+[[redirects]]
+  from = "/utalvany*"
+  to = "/ajandekutalvany.html"
+  status = 301
+
+# Lecserélt menü-PDF-ek — bármely régi fájlnév az aktuális PDF-re visz.
+# (A létező fájlokat a szabály nem írja felül, mert nincs "!" a státusz után.)
+# A cél az adatfájlokból jön, PDF-cserénél nem kell itt semmit átírni.
+[[redirects]]
+  from = "/file/next_szezonalis_*"
+  to = "{{ szezonalis.pdf }}"
+  status = 301
+
+[[redirects]]
+  from = "/file/next_etlap_*"
+  to = "{{ etlap.pdf }}"
+  status = 301
+
+[[redirects]]
+  from = "/file/next_desszert_*"
+  to = "{{ etlap.pdf }}"
+  status = 301
+
+[[redirects]]
+  from = "/file/next_reggeli_*"
+  to = "{{ reggeli.pdf }}"
+  status = 301
+
+# Bistro Trilógia — rövid, könnyen megosztható útvonalak
+[[redirects]]
+  from = "/trilogia"
+  to = "/bistro-trilogia.html"
+  status = 301
