@@ -1,0 +1,102 @@
+{
+  "pdf": "/file/bistro_trilogia.pdf",
+  "ar": 9990,
+  "fogasok": [
+    {
+      "id": "eloetel",
+      "cim": "Elő",
+      "cim_kiemelt": "ételek",
+      "angol": "Appetizers",
+      "tetelek": [
+        {
+          "nev": "Borjútatár",
+          "vega": false,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "Dijoni majonéz",
+          "angol": "Veal tartare, dijon mayonnaise",
+          "feltetek": []
+        },
+        {
+          "nev": "Sütőtökkrémleves",
+          "vega": true,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "Kókusztej, zöldalma, chili",
+          "angol": "Cream of pumpkin soup, coconut milk, green apple, chili",
+          "feltetek": []
+        }
+      ]
+    },
+    {
+      "id": "foetel",
+      "cim": "Fő",
+      "cim_kiemelt": "ételek",
+      "angol": "Mains",
+      "tetelek": [
+        {
+          "nev": "Sült Hokkaido tök",
+          "vega": true,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "Szilvaketchup, gyömbéres cékla, tökmag",
+          "angol": "Roasted Hokkaido pumpkin, plum ketchup, ginger-infused beetroot, pumpkin seeds",
+          "feltetek": []
+        },
+        {
+          "nev": "Ropogós sertéscsászár",
+          "vega": false,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "Karamellizált savanyúkáposzta, körte, burgonyapüré",
+          "angol": "Crispy pork belly, caramelized sauerkraut, pear, mashed potatoes",
+          "feltetek": []
+        },
+        {
+          "nev": "Angus hátszín",
+          "vega": false,
+          "ar": "+3.500 Ft",
+          "kategoria": "",
+          "leiras": "Sült hagyma, parázsburgonya",
+          "angol": "Angus sirloin steak, roasted onions, ember-roasted potatoes",
+          "feltetek": []
+        },
+        {
+          "nev": "Tépett libahúsos burger",
+          "vega": false,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "Édesburgonya",
+          "angol": "Pulled goose burger, sweet potato fries",
+          "feltetek": []
+        }
+      ]
+    },
+    {
+      "id": "desszert",
+      "cim": "Desszer",
+      "cim_kiemelt": "tek",
+      "angol": "Desserts",
+      "tetelek": [
+        {
+          "nev": "Tiramisu",
+          "vega": false,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "",
+          "angol": "Tiramisu",
+          "feltetek": []
+        },
+        {
+          "nev": "Somlói galuska",
+          "vega": false,
+          "ar": "",
+          "kategoria": "",
+          "leiras": "",
+          "angol": "Somlói sponge cake trifle",
+          "feltetek": []
+        }
+      ]
+    }
+  ]
+}

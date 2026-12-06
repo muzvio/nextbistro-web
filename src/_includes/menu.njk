@@ -1,0 +1,65 @@
+{#- Közös menüelemek — minden menüoldal ugyanígy rajzolja ki a tételeket. -#}
+
+{% macro tetel(t) %}
+    <div class="dish">
+      <div class="dish-top"><span class="dish-name">{{ t.nev }}{% if t.vega %}<span class="veg">Vega</span>{% endif %}</span>{% if t.ar %}<span class="dish-dots"></span><span class="dish-price">{{ t.ar }}</span>{% endif %}</div>
+      {%- if t.leiras or t.kategoria %}
+      <div class="dish-desc">{% if t.kategoria %}{{ t.kategoria }}{% if t.leiras %} · {% endif %}{% endif %}{{ t.leiras }}</div>
+      {%- endif %}
+      {%- if t.angol %}
+      <div class="dish-en">{{ t.angol }}</div>
+      {%- endif %}
+      {%- if t.feltetek and t.feltetek.length %}
+      <div class="addons">
+        <span class="addons-label">Feltétként kérhető · <em>Optional toppings</em></span>
+        {%- for f in t.feltetek %}
+        <div class="addon"><span class="addon-name">+ {{ f.nev }}</span><span class="dish-dots"></span><span class="addon-price">{{ f.ar }}</span>{% if f.angol %}<span class="addon-en">{{ f.angol }}</span>{% endif %}</div>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+    </div>
+{%- endmacro %}
+
+{% macro tetelek(lista, ketOszlop) %}
+{%- if ketOszlop %}
+    <div class="duo">
+{%- endif %}
+{%- for t in lista %}{{ tetel(t) }}{% endfor %}
+{%- if ketOszlop %}
+    </div>
+{%- endif %}
+{%- endmacro %}
+
+{#- Egy étlap/borlap szekció: cím, megjegyzés, tételek, záró megjegyzés, alblokkok -#}
+{% macro szekcio(s) %}
+  <section id="{{ s.id }}">
+    <h2>{{ s.cim }}<em>{{ s.cim_kiemelt }}</em></h2>
+    {%- if s.megjegyzes %}
+    <p class="sec-note">{{ s.megjegyzes }}</p>
+    {%- endif %}
+    <div class="rule"></div>
+{{- tetelek(s.tetelek, s.ket_oszlop) }}
+    {%- if s.zaro_megjegyzes %}
+    <p class="sec-note" style="margin-top:26px">{{ s.zaro_megjegyzes }}</p>
+    {%- endif %}
+    {%- for b in s.alblokkok %}
+
+    <h2 style="margin-top:64px;font-size:26px">{{ b.cim }}<em>{{ b.cim_kiemelt }}</em></h2>
+    <div class="rule"></div>
+{{- tetelek(b.tetelek, false) }}
+    {%- if b.zaro_megjegyzes %}
+    <p class="sec-note" style="margin-top:26px">{{ b.zaro_megjegyzes }}</p>
+    {%- endif %}
+    {%- endfor %}
+  </section>
+{%- endmacro %}
+
+{% macro tocLinkek(szekciok) %}
+{%- for s in szekciok %}{% if s.menupont %}
+    <a href="#{{ s.id }}">{{ s.menupont }}</a>
+{%- endif %}{% endfor %}
+{%- endmacro %}
+
+{#- noindex a teszt-címen -#}
+{% macro fej(teszt) %}{% if teszt %}
+<meta name="robots" content="noindex, nofollow">{% endif %}{% endmacro %}

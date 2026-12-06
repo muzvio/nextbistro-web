@@ -1,0 +1,1423 @@
+{% from "menu.njk" import tetel, tetelek, szekcio, tocLinkek, fej %}<!DOCTYPE html>
+<html lang="hu">
+<head>{{ fej(teszt) }}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Bistro — Étterem Debrecen, a Nagyerdőn</title>
+<meta name="description" content="Modern magyar konyha a Nagyerdőn, Debrecenben — Dining Guide TOP 100, Gault&Millau ajánlás. À la carte étlap minden nap: újragondolt klasszikusok, faszénen sült steakek, szezonális ajánlat. Hétköznap napi ebédmenü. Asztalfoglalás online.">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Next Bistro — Étterem Debrecen">
+<meta property="og:description" content="Modern magyar konyha a Nagyerdőn, szezonális alapanyagokból, gondosan készítve. Dining Guide TOP 100, Gault&amp;Millau ajánlás.">
+<meta property="og:url" content="https://www.nextbistro.hu/">
+<meta property="og:image" content="https://www.nextbistro.hu/file/belso.jpg">
+<meta property="og:site_name" content="Next Bistro">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.nextbistro.hu/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://www.nextbistro.hu/#restaurant",
+  "name": "Next Bistro",
+  "alternateName": "Next Bistro Debrecen",
+  "description": "Modern magyar bisztrókonyha Debrecenben, a Nagyerdőn: újragondolt klasszikusok, faszénen sült prémium steakek, yakiniku asztali grill, hétköznap napi ebédmenü. Dining Guide TOP 100, Gault&Millau ajánlás.",
+  "image": "https://www.nextbistro.hu/file/belso.jpg",
+  "url": "https://www.nextbistro.hu/",
+  "servesCuisine": ["Modern magyar", "Bisztró"],
+  "priceRange": "$$$",
+  "telephone": "+36203491130",
+  "email": "nextbistrodebrecen@gmail.com",
+  "acceptsReservations": true,
+  "menu": "https://www.nextbistro.hu/etlap.html",
+  "hasMenu": [
+    { "@type": "Menu", "name": "À la carte étlap", "url": "https://www.nextbistro.hu/etlap.html" },
+    { "@type": "Menu", "name": "Reggeli", "url": "https://www.nextbistro.hu/reggeli.html" },
+    { "@type": "Menu", "name": "Szezonális ajánlat", "url": "https://www.nextbistro.hu/szezonalis.html" },
+    { "@type": "Menu", "name": "Bistro Trilógia — hétköznap esti háromfogásos menü", "url": "https://www.nextbistro.hu/bistro-trilogia.html" },
+    { "@type": "Menu", "name": "Borlap", "url": "https://www.nextbistro.hu/borlap.html" }
+  ],
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJfeUNLpINR0cRCnTHgNgmPK0",
+  "sameAs": ["https://www.facebook.com/nextbistrodebrecen/", "https://www.instagram.com/nextbistrodebrecen/", "https://www.tripadvisor.co.hu/Restaurant_Review-g274890-d21179557-Reviews-Next_Bistro_Cafe-Debrecen_Hajdu_Bihar_County_Northern_Great_Plain.html"],
+  "award": ["Dining Guide TOP 100", "Gault&Millau ajánlás"],
+  "founder": { "@type": "Person", "name": "Albert István" },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.5511394,
+    "longitude": 21.6202836
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bólyai utca 2.",
+    "addressLocality": "Debrecen",
+    "postalCode": "4032",
+    "addressCountry": "HU"
+  },
+  "openingHoursSpecification": {{ nyitvatartas.napok | nyitvaLd | json | safe }}
+}
+</script>
+<script type="application/ld+json" id="menu-jsonld">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "name": "Heti ebédmenü",
+  "inLanguage": "hu",
+  "description": "Napi ebédmenü hétköznap 11:30–13:30 között."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "hu",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kell asztalt foglalni a Next Bistróba?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ajánlott, különösen hétköznap estére és hétvégére. Foglalni online a nextbistro.hu oldalon vagy telefonon lehet: +36 20 349 1130."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hol található a Next Bistro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Debrecenben, a Nagyerdő szomszédságában: Bólyai utca 2., 4032."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Milyen konyhát visz a Next Bistro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Modern magyar bisztrókonyhát, szezonális alapanyagokra építve — klasszikus ízek mai elkészítésben."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Honnan érkeznek az alapanyagok?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A prémium alapanyagok jelentős része a párizsi Rungis piacról — Európa legnagyobb gasztronómiai piacáról — érkezik. A steakek uruguayi és amerikai angusból, valamint magyar Hortobágy Angusból készülnek, a borjúhús Ausztriából jön. A tészták és mártások házi készítésűek."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mit találok az à la carte étlapon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Újragondolt magyar klasszikusokat és nemzetközi ízeket, faszénparázson sült prémium steakeket, szezonális ajánlatot, saját desszerteket és válogatott borlapot. Az étlap évente többször megújul, és a hét minden napján à la carte várjuk a vendégeket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi az a yakiniku, és kipróbálható a Next Bistróban?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen — a yakiniku a japán asztali grillezés: a vendég falatra szelt wagyu és angus húsokat süt magának az asztalára készített faszenes shichirin grillen. A Next Bistróban Debrecenben egyedülálló módon érhető el, a kínálat hamarosan két főre összeállított grilltálakkal bővül."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Van reggeli a Next Bistróban?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen — minden nap 8:30 és 11:00 között reggelivel várjuk a vendégeket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Van ebédmenü a Next Bistróban?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen, minden hétköznap 11:30 és 13:30 között kétfogásos ebédmenüt kínálunk: naponta változó leves és főétel, hetente frissülő kínálattal. Az aktuális heti menü a nextbistro.hu oldalon található."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hétvégén is van ebédmenü?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nincs — hétvégén à la carte étlappal várjuk a vendégeket, az ebédmenü hétfőtől péntekig él."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Van parkolási lehetőség a Next Bistrónál?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Korlátozott számban saját parkolóhelyek állnak rendelkezésre, a környéken pedig — a Bólyai utcán és az Egyetem sugárúton — fizetős utcai parkolás érhető el."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vannak vegetáriánus vagy mentes opciók?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen — az étlapon vegetáriánus és mentes fogások is szerepelnek, és a konyha kérésre igyekszik alkalmazkodni az egyéni igényekhez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lehet ajándékutalványt venni?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen — 10 000, 20 000, 30 000 és 50 000 Ft értékben, online. Az utalvány e-mailben érkezik, a vásárlástól számított egy évig érvényes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kutyabarát a Next Bistro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen, a Next Bistro kutyabarát étterem — négylábú kedvenceddel is szeretettel várunk."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #14110c;
+    --bg-2: #1b1710;
+    --panel: #211c14;
+    --gold: #c9a15c;
+    --gold-soft: #d8b878;
+    --gold-line: rgba(201,161,92,0.28);
+    --cream: #f2ead9;
+    --cream-dim: #b8ad97;
+    --ink: #14110c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--cream);
+    font-weight: 300;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip; /* NEM hidden: az iOS Safarin szétdobná a fixed elemeket */
+  }
+  h1, h2, h3, .display { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.08; }
+  .eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 3.5px; text-transform: uppercase;
+    color: var(--gold); 
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* ---- NAV ---- */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 32px;
+    background: rgba(20,17,12,0.55);
+    border-bottom: 1px solid transparent;
+    transition: all .35s ease;
+  }
+  /* A backdrop-filter pszeudo-elemen fut — a nav-on containing blockot képezne, szétdobná a fix mobil menüpanelt */
+  nav::before { content: ""; position: absolute; inset: 0; z-index: -1; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  nav.scrolled { background: rgba(20,17,12,0.92); border-bottom: 1px solid var(--gold-line); padding: 12px 32px; }
+  .brand { font-family: 'Marcellus', serif; font-size: 22px; letter-spacing: 4px; color: var(--cream); text-transform: uppercase; }
+  .brand span { color: var(--gold); }
+  .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.1vw, 30px); }
+  .nav-links a { font-size: 13px; letter-spacing: 1px; color: var(--cream-dim); transition: color .25s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links .lang { order: 9; }
+  .nav-links .nav-cta { order: 10; }
+  .nav-cta {
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    border: 1px solid var(--gold); color: var(--gold);
+    padding: 10px 20px; border-radius: 2px; transition: all .3s;
+  }
+  /* a dupla szelektor kell: a .nav-links a:hover különben felülírja a hover-betűszínt */
+  .nav-cta:hover, .nav-links .nav-cta:hover { background: var(--gold); color: var(--ink); }
+  .lang { display: flex; gap: 8px; align-items: center; font-size: 12px; letter-spacing: 1px; }
+  .lang button { background: none; border: none; color: var(--cream-dim); cursor: pointer; font-family: inherit; font-size: 12px; letter-spacing: 1px; padding: 2px 4px; }
+  .lang button.active { color: var(--gold); border-bottom: 1px solid var(--gold); }
+  .nav-toggle { display: none; }
+  @media (min-width: 861px) { .nav-links a { white-space: nowrap; } }
+  @media (min-width: 861px) and (max-width: 1040px) { .nav-links { gap: 11px; } .nav-links a { font-size: 12px; letter-spacing: .4px; } .nav-cta { padding: 10px 14px; } nav { padding-left: 22px; padding-right: 22px; } }
+
+  /* ---- HERO ---- */
+  .hero {
+    min-height: 100vh; position: relative;
+    padding-top: 96px;
+    display: flex; flex-direction: column; justify-content: center;
+    background:
+      radial-gradient(ellipse at 70% 20%, rgba(201,161,92,0.10), transparent 55%),
+      linear-gradient(180deg, #17130d 0%, #14110c 60%, #120f0a 100%);
+    overflow: hidden;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0;
+    background-image: url("/file/etelek-asztalon.jpg");
+    background-size: cover; background-position: center;
+    opacity: 0.14; mix-blend-mode: luminosity;
+  }
+  @media (max-width: 860px) {
+    .hero::after { opacity: 0.32; mix-blend-mode: normal; }
+  }
+  .hero-video {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; z-index: 1; opacity: 0; transition: opacity 1.2s ease;
+  }
+  .hero-video.playing { opacity: 1; }
+  .hero-veil {
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(20,17,12,.58) 0%, rgba(20,17,12,.68) 55%, rgba(20,17,12,.92) 88%, #14110c 100%);
+    opacity: 0; transition: opacity 1.2s ease;
+  }
+  .hero-veil.playing { opacity: 1; }
+  .hero-inner { position: relative; z-index: 2; text-align: center; padding-top: 60px; }
+  .hero-logo { margin: 6px 0 0; }
+  .hero-logo img { width: clamp(190px, 24vw, 290px); height: auto; display: block; margin: 0 auto; animation: fade 1.1s ease .15s both; }
+  nav .brand { opacity: 0; transform: translateY(-8px); transition: opacity .45s ease, transform .45s ease; pointer-events: none; }
+  body.hero-logo-kint nav .brand { opacity: 1; transform: none; pointer-events: auto; }
+  @media (prefers-reduced-motion: reduce) { nav .brand, .hero-logo img { transition: none; animation: none; } }
+  .hero .eyebrow { display: block; margin-bottom: 26px; animation: fade .9s ease .1s both; }
+  .hero h1 { font-size: clamp(44px, 8vw, 96px); font-weight: 400; letter-spacing: 0.5px; animation: fade 1s ease .25s both; }
+  .hero h1 em { font-style: italic; color: var(--gold-soft); }
+  .hero-sub {
+    max-width: 560px; margin: 30px auto 0; color: var(--cream-dim);
+    font-size: 16px; font-weight: 300; letter-spacing: .2px;
+    animation: fade 1s ease .45s both;
+  }
+  .hero-actions { margin-top: 42px; display: flex; gap: 16px; justify-content: center; animation: fade 1s ease .6s both; }
+  .btn-gold {
+    background: var(--gold); color: var(--ink);
+    padding: 15px 30px; border-radius: 2px;
+    font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 500;
+    transition: all .3s; border: 1px solid var(--gold);
+  }
+  .btn-gold:hover { background: var(--gold-soft); border-color: var(--gold-soft); transform: translateY(-2px); }
+  .btn-ghost {
+    border: 1px solid var(--gold-line); color: var(--cream);
+    padding: 15px 30px; border-radius: 2px;
+    font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 400;
+    transition: all .3s;
+  }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-scroll { margin-top: 54px; text-align: center; font-size: 11px; letter-spacing: 2px; color: var(--cream-dim); text-transform: uppercase; animation: fade 1s ease 1s both; }
+  .hero-badges { margin-top: 46px; display: flex; gap: 26px; justify-content: center; flex-wrap: wrap; animation: fade 1s ease .75s both; }
+  .hero-badges span { font-family: 'Marcellus', serif; font-size: 13px; letter-spacing: 2px; color: var(--cream-dim); text-transform: uppercase; position: relative; }
+  .hero-badges { gap: 44px; }
+
+  .fmodal { position: fixed; inset: 0; z-index: 300; display: none; align-items: center; justify-content: center; padding: 24px; background: rgba(12,10,7,.72); backdrop-filter: blur(6px); }
+  .fmodal.open { display: flex; }
+  .fmodal-panel { width: 100%; max-width: 760px; height: min(760px, 92vh); background: #fff; border: 1px solid var(--gold); display: flex; flex-direction: column; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+  .fmodal-head { display: flex; align-items: center; gap: 16px; padding: 12px 16px; background: #1b1710; border-bottom: 1px solid var(--gold-line); }
+  .fmodal-title { font-family: 'Marcellus', serif; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-right: auto; }
+  .fmodal-newtab { font-size: 11.5px; letter-spacing: 1px; color: var(--cream-dim); text-transform: uppercase; border-bottom: 1px solid var(--gold-line); }
+  .fmodal-newtab:hover { color: var(--gold); }
+  .fmodal-close { background: none; border: 1px solid var(--gold-line); color: var(--cream); width: 34px; height: 34px; font-size: 18px; line-height: 1; cursor: pointer; transition: all .25s; }
+  .fmodal-close:hover { border-color: var(--gold); color: var(--gold); }
+  .fmodal iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+  @media (max-width: 640px) {
+    .fmodal { padding: 0; }
+    .fmodal-panel { max-width: none; height: 100%; border: 0; }
+  }
+
+  /* ---- SECTIONS ---- */
+  section { position: relative; }
+  .menu-links-top { margin-top: 6px; }
+  .faves-label { margin-top: 46px; }
+  .band { padding: 110px 0; }
+  .center { text-align: center; }
+  .sec-head { max-width: 620px; margin: 0 auto 60px; text-align: center; }
+  .sec-head .eyebrow { display: block; margin-bottom: 18px; }
+  .sec-head h2 { font-size: clamp(32px, 5vw, 52px); font-weight: 400; }
+  .sec-head h2 em { font-style: italic; color: var(--gold-soft); }
+  .sec-head p { margin-top: 20px; color: var(--cream-dim); font-size: 16px; }
+
+  /* ---- INTRO / MISSION ---- */
+  .mission { background: linear-gradient(180deg, #14110c, #17130d); }
+  .mission-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 70px; align-items: center; }
+  .mission-copy h2 { font-size: clamp(30px, 4.5vw, 46px); font-weight: 400; margin-bottom: 24px; }
+  .mission-copy h2 em { font-style: italic; color: var(--gold-soft); }
+  .mission-copy p { color: var(--cream-dim); margin-bottom: 18px; font-size: 15.5px; }
+  .mission-figure { position: relative; aspect-ratio: 4/5; border: 1px solid var(--gold-line); overflow: hidden; }
+  .mission-figure img { width: 100%; height: 100%; object-fit: cover; opacity: .92; }
+  .mission-figure .tag { position: absolute; left: 0; bottom: 0; background: rgba(20,17,12,.85); border-top: 1px solid var(--gold-line); border-right: 1px solid var(--gold-line); padding: 12px 20px; font-family: 'Marcellus', serif; letter-spacing: 2px; font-size: 12px; color: var(--gold); text-transform: uppercase; }
+
+  @media (min-width: 861px) {
+    .mission-grid.flip .mission-copy { order: 2; }
+    .mission-grid.flip .mission-figure { order: 1; }
+  }
+
+  /* a --p (0..1) és --par értékét a görgetés-script írja */
+  .mission-figure.reveal { opacity: 1; transform: none; transition: none; }
+  @property --zoom { syntax: "<number>"; initial-value: 1; inherits: false; }
+  .mission-figure img {
+    --par: 0px; --zoom: 1;
+    transform: translateY(var(--par)) scale(var(--zoom));
+    will-change: transform;
+  }
+  body.scrub .mission-figure img { --zoom: calc(1.22 - 0.1 * var(--p, 0)); }
+  @media (prefers-reduced-motion: reduce) {
+    .mission-figure img { --zoom: 1 !important; transform: none !important; }
+  }
+
+  .award-badge { display: inline-flex; align-items: center; gap: 10px; }
+  .award-badge svg { width: 22px; height: 34px; stroke: var(--gold); fill: none; stroke-width: 1.1; opacity: .85; flex: none; }
+  .award-badge svg.jobb { transform: scaleX(-1); }
+  .award-badge .cim { display: flex; flex-direction: column; align-items: center; line-height: 1.5; }
+  .award-badge .cim b { font-family: 'Marcellus', serif; font-weight: 400; font-size: 13px; letter-spacing: 2px; color: var(--cream); text-transform: uppercase; }
+  .award-badge .cim i { font-style: normal; font-size: 10px; letter-spacing: 2.5px; color: var(--gold); text-transform: uppercase; }
+
+
+
+  /* ---- AJÁNDÉKUTALVÁNY ---- */
+  .voucher-band { background: linear-gradient(180deg, #17130d, #14110c); border-top: 1px solid var(--gold-line); border-bottom: 1px solid var(--gold-line); }
+  .voucher-in { max-width: 620px; margin: 0 auto; text-align: center; }
+  .voucher-in .eyebrow { display: block; margin-bottom: 18px; }
+  .voucher-in h2 { font-size: clamp(30px, 4.4vw, 44px); font-weight: 400; }
+  .voucher-in h2 em { font-style: italic; color: var(--gold-soft); }
+  .voucher-in p { margin-top: 20px; color: var(--cream-dim); font-size: 16px; }
+  .voucher-in .btn-gold { display: inline-block; margin-top: 34px; }
+
+  /* ---- DAILY MENU (signature) ---- */
+  .menu-band { background:
+      linear-gradient(180deg, #17130d, #14110c);
+    border-top: 1px solid var(--gold-line); border-bottom: 1px solid var(--gold-line); }
+  .menu-meta { text-align: center; color: var(--cream-dim); font-size: 13px; letter-spacing: 1px; margin-bottom: 8px; }
+  .menu-meta strong { color: var(--gold); font-weight: 500; }
+  .menu-note { text-align:center; font-size:12px; color:var(--cream-dim); margin-top:34px; letter-spacing:.3px; }
+  .days { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 40px; }
+  .day {
+    background: var(--panel); border: 1px solid var(--gold-line);
+    padding: 26px 24px; border-radius: 3px; position: relative;
+    transition: transform .3s, border-color .3s; min-height: 200px;
+  }
+  .day.today { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 20px 40px -20px rgba(201,161,92,.4); }
+  .day.today::before {
+    content: "MA"; position: absolute; top: -11px; left: 24px;
+    background: var(--gold); color: var(--ink);
+    font-size: 10px; font-weight: 600; letter-spacing: 2px;
+    padding: 3px 10px; border-radius: 2px;
+  }
+  .day .dname { font-family: 'Marcellus', serif; font-size: 17px; letter-spacing: 2px; color: var(--gold-soft); text-transform: uppercase; margin-bottom: 4px; }
+  .day .ddate { font-size: 11px; color: var(--cream-dim); letter-spacing: 1px; margin-bottom: 18px; }
+  .day .course { padding: 10px 0; border-top: 1px solid rgba(201,161,92,.14); }
+  .day .course:first-of-type { border-top: none; }
+  .day .course .label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); opacity: .8; }
+  .day .course .dish { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--cream); line-height: 1.25; margin-top: 2px; }
+  .day.weekend-hint { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .day.weekend-hint .dish { font-size: 22px; color: var(--gold-soft); font-style: italic; }
+
+  /* ---- FAVES ---- */
+  .faves-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+  .fave { position: relative; aspect-ratio: 3/4; overflow: hidden; border: 1px solid var(--gold-line); }
+  .fave img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; opacity:.9; }
+  .fave:hover img { transform: scale(1.05); }
+  .fave .cap { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; background: linear-gradient(180deg, transparent 40%, rgba(18,15,10,.9)); }
+  .fave .cap .n { font-family: 'Marcellus', serif; color: var(--gold); font-size: 12px; letter-spacing: 2px; }
+  .fave .cap .t { font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--cream); }
+  .menu-links { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; margin-top: 46px; }
+  .menu-links a { font-size: 12.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--cream); border: 1px solid var(--gold-line); padding: 13px 26px; transition: all .3s; }
+  .menu-links a:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+
+  /* ---- RESERVE CTA ---- */
+  .reserve { text-align: center; background:
+      radial-gradient(ellipse at 50% 0%, rgba(201,161,92,.12), transparent 60%), #17130d; padding: 120px 0; }
+  .reserve h2 { font-size: clamp(34px, 5.5vw, 58px); font-weight: 400; }
+  .reserve h2 em { font-style: italic; color: var(--gold-soft); }
+  .reserve p { color: var(--cream-dim); margin: 20px auto 38px; max-width: 480px; }
+
+  /* ---- FOGLALÓ WIDGET (Eveve-átadás) ---- */
+  .book { max-width: 680px; margin: 0 auto 34px; background: var(--panel); border: 1px solid var(--gold-line); border-radius: 3px; padding: 34px 34px 30px; text-align: left; }
+  .book-label { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); opacity: .85; margin-bottom: 12px; display: block; }
+  .book-row { margin-bottom: 26px; }
+  .book-days { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+  .book-days::-webkit-scrollbar { display: none; }
+  .bdate {
+    width: 100%; box-sizing: border-box;
+    min-height: 49px; -webkit-appearance: none; appearance: none; border-radius: 0;
+    text-align: left;
+    background: transparent; color: var(--cream);
+    border: 1px solid var(--gold-line); padding: 14px 16px;
+    font-family: 'Inter', sans-serif; font-size: 15px; letter-spacing: .5px;
+    color-scheme: dark; /* a natív naptár is sötét témában nyílik */
+    transition: border-color .3s;
+  }
+  .bdate:hover, .bdate:focus { border-color: var(--gold); outline: none; }
+  .bdate::-webkit-calendar-picker-indicator { filter: invert(.8) sepia(1) saturate(3) hue-rotate(-15deg); cursor: pointer; }
+  .bday {
+    flex: 0 0 auto; min-width: 76px; text-align: center; cursor: pointer;
+    background: none; border: 1px solid var(--gold-line); border-radius: 2px;
+    padding: 10px 8px 9px; color: var(--cream-dim); font-family: 'Inter', sans-serif;
+    transition: all .25s;
+  }
+  .bday .bd-name { display: block; font-family: 'Marcellus', serif; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .bday .bd-date { display: block; font-size: 11px; margin-top: 3px; letter-spacing: .5px; }
+  .bday:hover { border-color: var(--gold); color: var(--cream); }
+  .bday.sel { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  .bday.sel .bd-name, .bday.sel .bd-date { color: var(--ink); }
+  .book-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .book-select { position: relative; }
+  .book-select select {
+    width: 100%; appearance: none; -webkit-appearance: none;
+    background: var(--bg-2); border: 1px solid var(--gold-line); border-radius: 2px;
+    color: var(--cream); font-family: 'Inter', sans-serif; font-weight: 300;
+    font-size: 15px; letter-spacing: .5px; padding: 13px 40px 13px 16px; cursor: pointer;
+    transition: border-color .25s;
+  }
+  .book-select select:hover, .book-select select:focus { border-color: var(--gold); outline: none; }
+  .book-select::after { content: "▾"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: var(--gold); pointer-events: none; font-size: 13px; }
+  .book-guests { display: flex; align-items: center; border: 1px solid var(--gold-line); border-radius: 2px; background: var(--bg-2); }
+  .book-guests button {
+    background: none; border: none; color: var(--gold); font-size: 20px; font-family: 'Inter', sans-serif;
+    width: 48px; height: 48px; cursor: pointer; transition: color .25s; line-height: 1;
+  }
+  .book-guests button:hover { color: var(--gold-soft); }
+  .book-guests button:disabled { color: var(--gold-line); cursor: default; }
+  .book-guests .bg-num { flex: 1; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 22px; color: var(--cream); }
+  .book-foot { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 4px; flex-wrap: wrap; }
+  .book-summary { font-size: 13px; color: var(--cream-dim); letter-spacing: .3px; }
+  .book-summary strong { color: var(--gold-soft); font-weight: 500; }
+  .book .btn-gold { border: none; cursor: pointer; font-family: 'Inter', sans-serif; }
+  .book-alt { font-size: 12.5px; color: var(--cream-dim); letter-spacing: .3px; }
+  .book-alt a { color: var(--gold); border-bottom: 1px solid var(--gold-line); padding-bottom: 1px; }
+  .book-alt a:hover { border-color: var(--gold); }
+  @media (max-width: 640px) {
+    .book { padding: 26px 20px 24px; }
+    .book-cols { grid-template-columns: 1fr; gap: 22px; }
+    .book-foot { flex-direction: column; align-items: stretch; text-align: center; }
+    .book .btn-gold { width: 100%; }
+  }
+
+  /* ---- GYIK ---- */
+  .faq-list { max-width: 720px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid var(--gold-line); padding: 26px 4px; }
+  .faq-item:first-child { border-top: 1px solid var(--gold-line); }
+  .faq-q { font-family: 'Marcellus', serif; font-size: 17px; letter-spacing: 1px; color: var(--gold-soft); margin-bottom: 10px; }
+  .faq-a { color: var(--cream-dim); font-weight: 300; font-size: 15px; line-height: 1.7; }
+  .faq-a a { color: var(--gold); border-bottom: 1px solid var(--gold-line); padding-bottom: 1px; }
+  .faq-a a:hover { border-color: var(--gold); }
+
+  /* ---- SÉFEK ---- */
+  .chefs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; max-width: 820px; margin: 0 auto; }
+  .chef-card { background: var(--panel); border: 1px solid var(--gold-line); border-radius: 3px; padding: 34px 32px 30px; text-align: center; }
+  .chef-name { font-family: 'Cormorant Garamond', serif; font-size: 27px; color: var(--cream); }
+  .chef-role { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin: 8px 0 16px; }
+  .chef-bio { color: var(--cream-dim); font-weight: 300; font-size: 14.5px; line-height: 1.75; }
+  .chefs-cred { text-align: center; margin: 34px auto 0; max-width: 560px; color: var(--cream-dim); font-size: 14px; letter-spacing: .3px; }
+  .chefs-cred strong { color: var(--gold-soft); font-weight: 500; }
+  @media (max-width: 640px) { .chefs-grid { grid-template-columns: 1fr; } }
+
+  /* ---- FOOTER ---- */
+  footer { background: #0f0c08; border-top: 1px solid var(--gold-line); padding: 70px 0 34px; }
+  .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 50px; }
+  .foot-brand .brand { display: block; margin-bottom: 16px; }
+  .foot-brand p { color: var(--cream-dim); font-size: 14px; max-width: 300px; }
+  .foot-col h4 { font-family: 'Marcellus', serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+  .foot-col p, .foot-col a { display: block; color: var(--cream-dim); font-size: 14px; margin-bottom: 7px; }
+  .foot-col a:hover { color: var(--gold); }
+  .hours-row { display: flex; justify-content: space-between; font-size: 13px; color: var(--cream-dim); max-width: 230px; }
+  .hours-row.now { color: var(--gold); }
+  .foot-bottom { border-top: 1px solid rgba(201,161,92,.15); margin-top: 50px; padding-top: 24px; display: flex; justify-content: space-between; font-size: 12px; color: var(--cream-dim); letter-spacing: .5px; }
+
+  @keyframes fade { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 860px) {
+    .nav-links { position: fixed; inset: 0 0 0 auto; width: 82%; max-width: 340px; background: #1b1710; flex-direction: column; align-items: flex-start; justify-content: flex-start; padding: 110px 36px 40px; gap: 6px; transform: translateX(100%); transition: transform .4s; border-left: 1px solid var(--gold-line); overflow-y: auto; }
+    .nav-links.open { transform: none; box-shadow: -30px 0 60px rgba(0,0,0,.5); }
+    .nav-links a { font-size: 17px; padding: 10px 0; width: 100%; border-bottom: 1px solid rgba(201,161,92,.12); }
+    .nav-links .lang { margin-top: 18px; }
+    .nav-links .lang button { font-size: 15px; padding: 6px 10px; }
+    .nav-links .nav-cta { margin: 0; padding: 20px 0; text-align: left; background: none;
+      border: none; border-bottom: 1px solid rgba(201,161,92,.12);
+      color: var(--gold); width: 100%; order: 0; }
+    .nav-links .nav-cta:hover { background: none; color: var(--gold); }
+    .nav-links .lang { order: 0; }
+    /* iOS: blur helyett tömör háttér — megbízhatóbb */
+    .nav-links { height: 100dvh; }
+    .nav-toggle { display: block; background: none; border: none; color: var(--gold); font-size: 26px; cursor: pointer; z-index: 101; }
+    .mission-grid { grid-template-columns: 1fr; gap: 40px; }
+    .faves-grid { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr; gap: 34px; }
+    .hero-actions { flex-direction: column; align-items: center; }
+    .band { padding: 80px 0; }
+  }
+
+  /* NEXT LOGÓ (beágyazott) */
+  .logo-mark { display:inline-block; background-image:url("data:image/png;base64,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"); background-size:contain; background-repeat:no-repeat; background-position:center; }
+  .nav-logo { height:44px; width:54px; }
+  nav.scrolled .nav-logo { height:38px; width:47px; }
+  .foot-logo { height:92px; width:113px; margin-bottom:14px; }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="brand" aria-label="Next Bistro"><span class="logo-mark nav-logo"></span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menü">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#etlap" data-hu="Étlap" data-en="Menu" data-de="Speisekarte">Étlap</a>
+    <a href="bistro-trilogia.html" data-hu="Bistro Trilógia" data-en="Bistro Trilogy" data-de="Bistro Trilogie">Bistro Trilógia</a>
+    <a href="reggeli.html" data-hu="Reggeli" data-en="Breakfast" data-de="Frühstück">Reggeli</a>
+    <a href="ajandekutalvany.html" data-hu="Utalvány" data-en="Voucher" data-de="Gutschein">Utalvány</a>
+    <a href="#foglalas" class="nav-cta" data-hu="Asztalfoglalás" data-en="Reserve" data-de="Reservieren">Asztalfoglalás</a>
+    <a href="#menu" data-hu="Ebédmenü" data-en="Lunch" data-de="Mittagsmenü">Ebédmenü</a>
+    <a href="#kapcsolat" data-hu="Kapcsolat" data-en="Contact" data-de="Kontakt">Kapcsolat</a>
+    <a href="rolunk-irtak.html" data-hu="Rólunk írták" data-en="Press" data-de="Presse">Rólunk írták</a>
+    <div class="lang">
+      <button class="active" data-lang="hu">HU</button><span style="color:var(--gold-line)">/</span><button data-lang="en">EN</button><span style="color:var(--gold-line)">/</span><button data-lang="de">DE</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <!-- Hero videó: csak asztali nézetben töltődik — a forrást a lenti script állítja be -->
+  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <div class="hero-veil" id="heroVeil"></div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow" data-hu="Debrecen · Nagyerdő" data-en="Debrecen · Nagyerdő">Debrecen · Nagyerdő</span>
+    <h1 class="hero-logo"><img src="/file/nextlogo-hero.png" alt="Next Bistro — étterem Debrecenben, a Nagyerdőn" width="720" height="603"></h1>
+    <p class="hero-sub" data-hu="Modern magyar konyha szezonális alapanyagokból, gondosan készítve." data-en="Modern Hungarian cuisine from seasonal ingredients, made with care." data-de="Moderne ungarische Küche aus saisonalen Zutaten, mit Sorgfalt zubereitet.">Modern magyar konyha szezonális alapanyagokból, gondosan készítve.</p>
+    <div class="hero-actions">
+      <a href="#foglalas" class="btn-gold" data-hu="Asztalfoglalás" data-en="Book a table" data-de="Tisch reservieren">Asztalfoglalás</a>
+      <a href="etlap.html" class="btn-ghost" data-hu="Étlap" data-en="Menu" data-de="Speisekarte">Étlap</a>
+    </div>
+    <div class="hero-badges" id="heroBadges">
+      <span class="award-badge"><svg viewBox="0 0 22 34" aria-hidden="true"><path d="M11 32 C5 26 3 18 5 8 M5 8 C3 10 1 9 1 6 C4 5 6 6 5 8 Z M6.5 14 C4 15 2 13.5 2.5 11 C5.5 10.7 7.3 12.5 6.5 14 Z M8 19.5 C5.5 21 3.5 19.5 3.8 17 C6.8 16.7 8.8 18 8 19.5 Z M10 25 C7.8 26.8 5.6 25.6 5.7 23 C8.7 22.6 10.7 23.6 10 25 Z M5 8 C7.5 7.6 9 5.5 8 3 C5 3.4 3.8 5.8 5 8 Z M6.5 14 C9 13.8 10.8 11.9 10 9.4 C7 9.7 5.6 12 6.5 14 Z M8 19.5 C10.6 19.4 12.4 17.6 11.7 15 C8.7 15.3 7.2 17.6 8 19.5 Z M10 25 C12.6 25.1 14.4 23.4 13.8 20.8 C10.9 21 9.3 23.2 10 25 Z"/></svg><span class="cim"><b>TOP 100</b><i>Dining Guide</i></span><svg class="jobb" viewBox="0 0 22 34" aria-hidden="true"><path d="M11 32 C5 26 3 18 5 8 M5 8 C3 10 1 9 1 6 C4 5 6 6 5 8 Z M6.5 14 C4 15 2 13.5 2.5 11 C5.5 10.7 7.3 12.5 6.5 14 Z M8 19.5 C5.5 21 3.5 19.5 3.8 17 C6.8 16.7 8.8 18 8 19.5 Z M10 25 C7.8 26.8 5.6 25.6 5.7 23 C8.7 22.6 10.7 23.6 10 25 Z M5 8 C7.5 7.6 9 5.5 8 3 C5 3.4 3.8 5.8 5 8 Z M6.5 14 C9 13.8 10.8 11.9 10 9.4 C7 9.7 5.6 12 6.5 14 Z M8 19.5 C10.6 19.4 12.4 17.6 11.7 15 C8.7 15.3 7.2 17.6 8 19.5 Z M10 25 C12.6 25.1 14.4 23.4 13.8 20.8 C10.9 21 9.3 23.2 10 25 Z"/></svg></span>
+      <span class="award-badge"><svg viewBox="0 0 22 34" aria-hidden="true"><path d="M11 32 C5 26 3 18 5 8 M5 8 C3 10 1 9 1 6 C4 5 6 6 5 8 Z M6.5 14 C4 15 2 13.5 2.5 11 C5.5 10.7 7.3 12.5 6.5 14 Z M8 19.5 C5.5 21 3.5 19.5 3.8 17 C6.8 16.7 8.8 18 8 19.5 Z M10 25 C7.8 26.8 5.6 25.6 5.7 23 C8.7 22.6 10.7 23.6 10 25 Z M5 8 C7.5 7.6 9 5.5 8 3 C5 3.4 3.8 5.8 5 8 Z M6.5 14 C9 13.8 10.8 11.9 10 9.4 C7 9.7 5.6 12 6.5 14 Z M8 19.5 C10.6 19.4 12.4 17.6 11.7 15 C8.7 15.3 7.2 17.6 8 19.5 Z M10 25 C12.6 25.1 14.4 23.4 13.8 20.8 C10.9 21 9.3 23.2 10 25 Z"/></svg><span class="cim"><b>Gault&amp;Millau</b><i data-hu="ajánlott étterem" data-en="recommended" data-de="empfohlen">ajánlott étterem</i></span><svg class="jobb" viewBox="0 0 22 34" aria-hidden="true"><path d="M11 32 C5 26 3 18 5 8 M5 8 C3 10 1 9 1 6 C4 5 6 6 5 8 Z M6.5 14 C4 15 2 13.5 2.5 11 C5.5 10.7 7.3 12.5 6.5 14 Z M8 19.5 C5.5 21 3.5 19.5 3.8 17 C6.8 16.7 8.8 18 8 19.5 Z M10 25 C7.8 26.8 5.6 25.6 5.7 23 C8.7 22.6 10.7 23.6 10 25 Z M5 8 C7.5 7.6 9 5.5 8 3 C5 3.4 3.8 5.8 5 8 Z M6.5 14 C9 13.8 10.8 11.9 10 9.4 C7 9.7 5.6 12 6.5 14 Z M8 19.5 C10.6 19.4 12.4 17.6 11.7 15 C8.7 15.3 7.2 17.6 8 19.5 Z M10 25 C12.6 25.1 14.4 23.4 13.8 20.8 C10.9 21 9.3 23.2 10 25 Z"/></svg></span>
+    </div>
+    <div class="hero-scroll" data-hu="Görgess ↓" data-en="Scroll ↓" data-de="Scrollen ↓">Görgess ↓</div>
+  </div>
+
+</header>
+
+<!-- MISSION -->
+<section class="band mission" id="konyha">
+  <div class="wrap mission-grid">
+    <div class="mission-copy reveal">
+      <span class="eyebrow" data-hu="A konyha" data-en="The kitchen" data-de="Die Küche">A konyha</span>
+      <h2 style="margin-top:14px" data-hu="A minőség a <em>részletekben</em> van" data-en-html="Quality lives in the <em>details</em>" data-de-html="Qualität liegt im <em>Detail</em>">A minőség a <em>részletekben</em> van</h2>
+      <p data-hu="Ismert hazai kedvenceinket újragondoljuk, és a legizgalmasabb nemzetközi ízekből válogatunk hozzá. Szezonális alapanyagok, magyar termelők, esztétikus tálalás — és a legfontosabb, az íz." data-en="We reimagine beloved Hungarian classics and pair them with the most exciting international flavours. Seasonal ingredients, Hungarian producers, careful plating — and above all, taste." data-de="Wir denken beliebte ungarische Klassiker neu und kombinieren sie mit den spannendsten internationalen Aromen. Saisonale Zutaten, ungarische Erzeuger, ästhetisches Anrichten — und vor allem der Geschmack.">Ismert hazai kedvenceinket újragondoljuk, és a legizgalmasabb nemzetközi ízekből válogatunk hozzá. Szezonális alapanyagok, magyar termelők, esztétikus tálalás — és a legfontosabb, az íz.</p>
+      <p data-hu="Nálunk minden fogásnak külön története van, az alapanyag beszerzésétől a tálalásig. A hét bármely napján, amikor betérsz hozzánk." data-en="Behind every detail there's a story to be told, from sourcing to plating. Any day of the week you step in." data-de="Hinter jedem Detail steht Absicht, von der Beschaffung bis zum Anrichten. An jedem Tag der Woche, an dem Sie bei uns vorbeischauen.">Nálunk minden fogásnak külön története van, az alapanyag beszerzésétől a tálalásig. A hét bármely napján, amikor betérsz hozzánk.</p>
+    </div>
+    <div class="mission-figure reveal">
+      <img src="/file/belso2.jpg" alt="Next Bistro enteriőr: smaragdzöld bársony boxok, aranygömb csillárok, boros fal" loading="lazy" width="1200" height="1800">
+      <div class="tag">Nagyerdő · Debrecen</div>
+    </div>
+  </div>
+</section>
+
+<!-- A TULAJDONOS -->
+<section class="band" id="istvan">
+  <div class="wrap">
+    <div class="mission-grid flip">
+      <div class="mission-copy reveal">
+        <span class="eyebrow" data-hu="A tulajdonos" data-en="The owner" data-de="Der Inhaber">A tulajdonos</span>
+        <h2 style="margin-top:14px" data-hu="Minden <em>részletre</em> figyelünk" data-en-html="We mind <em>every detail</em>" data-de-html="Wir achten auf <em>jedes Detail</em>">Minden <em>részletre</em> figyelünk</h2>
+        <p data-hu="A Next mögött nem egy arc áll, hanem egy szemlélet. A tulajdonos Albert István minden nap ott van a házban és kóstol, kérdez, figyel. Az ő mércéje látszik a tányéron, a pohárban. Semmi nem kerül eléd, ami mögé ne állna oda személyesen hittel, jó szívvel." data-en="Behind Next stands not a face but an attitude. Owner Albert István is in the house every day — tasting, asking, noticing. His standard shows on the plate and in the glass. Nothing reaches your table that he wouldn't stand behind personally, with conviction and a good heart." data-de="Hinter dem Next steht kein Gesicht, sondern eine Haltung. Inhaber Albert István ist jeden Tag im Haus — er kostet, fragt, achtet. Sein Maßstab zeigt sich auf dem Teller und im Glas. Nichts kommt auf Ihren Tisch, hinter dem er nicht persönlich stünde — mit Überzeugung und gutem Herzen.">A Next mögött nem egy arc áll, hanem egy szemlélet. A tulajdonos Albert István minden nap ott van a házban és kóstol, kérdez, figyel. Az ő mércéje látszik a tányéron, a pohárban. Semmi nem kerül eléd, ami mögé ne állna oda személyesen hittel, jó szívvel.</p>
+        <p data-hu="„A mi küldetésünk a ti élményetek.” Ez nálunk munkaköri leírás, nem egy üres szlogen. A beszerzéstől a tálalásig ugyanaz a figyelem jut minden apró részletre." data-en="&quot;Our mission is your experience.&quot; For us, that's a job description, not an empty slogan. From sourcing to plating, the same attention goes into every small detail." data-de="„Unsere Mission ist Ihr Erlebnis.” Das ist bei uns eine Stellenbeschreibung, kein leerer Slogan. Von der Beschaffung bis zum Anrichten gilt jedem kleinen Detail dieselbe Aufmerksamkeit.">„A mi küldetésünk a ti élményetek.” Ez nálunk munkaköri leírás, nem egy üres szlogen. A beszerzéstől a tálalásig ugyanaz a figyelem jut minden apró részletre.</p>
+      </div>
+      <div class="mission-figure reveal">
+        <img src="/file/istvan-erlelo.jpg" alt="Albert István, a Next Bistro tulajdonosa a húsérlelő szekrény előtt, kezében wagyu és ribeye húsokkal" loading="lazy">
+        <div class="tag">Albert István · Tulajdonos</div>
+      </div>
+    </div>
+    <p class="chefs-cred" data-hu-html="A Next Bistrót a <strong>Dining Guide TOP 100</strong> étterme közt jegyzik, és a <strong>Gault&amp;Millau</strong> is ajánlja. <a href='rolunk-irtak.html' style='color:var(--gold);border-bottom:1px solid var(--gold-line)'>Rólunk írták →</a>" data-en-html="Next Bistro is listed among the <strong>Dining Guide TOP 100</strong> restaurants and recommended by <strong>Gault&amp;Millau</strong>. <a href='rolunk-irtak.html' style='color:var(--gold);border-bottom:1px solid var(--gold-line)'>Press coverage →</a>" data-de-html="Das Next Bistro zählt zu den <strong>Dining Guide TOP 100</strong> und wird von <strong>Gault&amp;Millau</strong> empfohlen. <a href='rolunk-irtak.html' style='color:var(--gold);border-bottom:1px solid var(--gold-line)'>Presse →</a>">A Next Bistrót a <strong>Dining Guide TOP 100</strong> étterme közt jegyzik, és a <strong>Gault&amp;Millau</strong> is ajánlja. <a href="rolunk-irtak.html" style="color:var(--gold);border-bottom:1px solid var(--gold-line)">Rólunk írták →</a></p>
+  </div>
+</section>
+
+<!-- DAILY MENU (signature) -->
+<section class="band" id="etlap">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-hu="À la carte — minden nap" data-en="À la carte — every day" data-de="À la carte — jeden Tag">À la carte — minden nap</span>
+      <h2 data-hu="Az <em>étlapunk</em>" data-en-html="Our <em>menu</em>" data-de-html="Unsere <em>Speisekarte</em>">Az <em>étlapunk</em></h2>
+      <p data-hu="Újragondolt magyar klasszikusok és nemzetközi ízek, faszénparázson sült prémium steakek, szezonális ajánlat, saját desszertek és gondosan válogatott borlap. Az étlapunk évente többször megújul, hogy mindig a legjobb szezonális alapanyagokból dolgozhassunk — à la carte a hét minden napján." data-en="Reimagined Hungarian classics and international flavours, premium steaks grilled over charcoal, a seasonal selection, house desserts and a carefully curated wine list. Our menu is renewed several times a year to follow the best seasonal produce — à la carte, every day of the week." data-de="Neu gedachte ungarische Klassiker und internationale Aromen, über Holzkohle gegrillte Premium-Steaks, saisonale Empfehlungen, hausgemachte Desserts und eine sorgfältig kuratierte Weinkarte. Unsere Speisekarte wird mehrmals im Jahr erneuert — à la carte, an jedem Tag der Woche.">Újragondolt magyar klasszikusok és nemzetközi ízek, faszénparázson sült prémium steakek, szezonális ajánlat, saját desszertek és gondosan válogatott borlap. Az étlapunk évente többször megújul, hogy mindig a legjobb szezonális alapanyagokból dolgozhassunk — à la carte a hét minden napján.</p>
+    </div>
+    <div class="menu-links menu-links-top">
+      <a href="etlap.html" data-hu="Étlap" data-en="Menu" data-de="Speisekarte">Étlap</a>
+      <a href="reggeli.html" data-hu="Reggeli" data-en="Breakfast" data-de="Frühstück">Reggeli</a>
+      <a href="szezonalis.html" data-hu="Szezonális ajánlat" data-en="Seasonal" data-de="Saisonales Angebot">Szezonális ajánlat</a>
+      <a href="bistro-trilogia.html" data-hu="Bistro Trilógia" data-en="Bistro Trilogy" data-de="Bistro Trilogie">Bistro Trilógia</a>
+      <a href="etlap.html#desszert" data-hu="Desszertek" data-en="Desserts" data-de="Desserts">Desszertek</a>
+      <a href="borlap.html" data-hu="Borlap" data-en="Wine list" data-de="Weinkarte">Borlap</a>
+    </div>
+    <p class="menu-meta faves-label" data-hu="A Ti kedvenceitek:" data-en="Your favourites:" data-de="Ihre Favoriten:">A Ti kedvenceitek:</p>
+    <div class="faves-grid">
+      <div class="fave reveal"><img src="/file/kedvenc-borjuszuz-varganyaval.jpg" alt="Borjúszűz vargányával" loading="lazy"><div class="cap"><span class="n">01</span><span class="t" data-hu="Borjúszűz vargányával" data-en="Veal tenderloin with porcini" data-de="Kalbsfilet mit Steinpilzen">Borjúszűz vargányával</span></div></div>
+      <div class="fave reveal"><img src="/file/kedvenc-grillezett-kacsamaj-cekla.jpg" alt="Grillezett kacsamáj, cékla" loading="lazy"><div class="cap"><span class="n">02</span><span class="t" data-hu="Grillezett kacsamáj, cékla" data-en="Grilled duck liver, beetroot" data-de="Gegrillte Entenleber, Rote Bete">Grillezett kacsamáj, cékla</span></div></div>
+      <div class="fave reveal"><img src="/file/kedvenc-mazas-sult-edesburgonya.jpg" alt="Mázas sült édesburgonya" loading="lazy"><div class="cap"><span class="n">03</span><span class="t" data-hu="Mázas sült édesburgonya" data-en="Glazed roasted sweet potato" data-de="Glasierte geröstete Süßkartoffel">Mázas sült édesburgonya</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- YAKINIKU -->
+<!-- AJÁNDÉKUTALVÁNY -->
+<section class="band voucher-band" id="utalvany">
+  <div class="wrap">
+    <div class="voucher-in reveal">
+      <span class="eyebrow" data-hu="Ajándékutalvány" data-en="Gift voucher" data-de="Geschenkgutschein">Ajándékutalvány</span>
+      <h2 data-hu-html="Élmény <em>ajándékba</em>" data-en-html="An <em>experience</em> as a gift" data-de-html="Ein <em>Erlebnis</em> als Geschenk">Élmény <em>ajándékba</em></h2>
+      <p data-hu="Egy vacsora a Nagyerdőn, faszénparázson sült steakkel és gondosan válogatott borokkal. Az utalvány e-mailben érkezik, a vásárlástól számított egy évig érvényes." data-en="A dinner by the Nagyerdő, with charcoal-grilled steaks and carefully selected wines. The voucher arrives by e-mail and is valid for one year from purchase." data-de="Ein Abendessen am Nagyerdő, mit über Holzkohle gegrillten Steaks und sorgfältig ausgewählten Weinen. Der Gutschein kommt per E-Mail und ist ein Jahr ab Kauf gültig.">Egy vacsora a Nagyerdőn, faszénparázson sült steakkel és gondosan válogatott borokkal. Az utalvány e-mailben érkezik, a vásárlástól számított egy évig érvényes.</p>
+      <a href="ajandekutalvany.html" class="btn-gold" data-hu="Utalvány vásárlása" data-en="Buy a voucher" data-de="Gutschein kaufen">Utalvány vásárlása</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="yakiniku">
+  <div class="wrap">
+    <div class="mission-grid">
+      <div class="mission-copy reveal">
+        <span class="eyebrow" data-hu="Autentikus asztali grill élmény" data-en="An authentic tabletop grill experience" data-de="Authentisches Grillerlebnis am Tisch">Autentikus asztali grill élmény</span>
+        <h2 style="margin-top:14px" data-hu="A parázs az <em>asztalodra</em> költözik" data-en-html="The embers move to <em>your table</em>" data-de-html="Die Glut zieht an <em>Ihren Tisch</em>">A parázs az <em>asztalodra</em> költözik</h2>
+        <p data-hu="Yakiniku — a japán asztali grillezés — a Nextben, a városban egyedülálló módon. Falatra szelt wagyut és angust kapsz, az asztalodra pedig faszenes shichirin grillt: te magad sütöd, pontosan úgy, ahogy a legjobban szereted." data-en="Yakiniku — Japanese tabletop grilling — at Next, the only place in town to offer it. You get bite-sized cuts of wagyu and angus, and a charcoal shichirin grill at your table: you cook them yourself, exactly the way you like them best." data-de="Yakiniku — japanisches Grillen am Tisch — im Next, als einzigem Haus der Stadt. Sie erhalten mundgerecht geschnittenes Wagyu und Angus sowie einen Shichirin-Holzkohlegrill an Ihren Tisch: Sie grillen selbst, genau so, wie Sie es am liebsten mögen.">Yakiniku — a japán asztali grillezés — a Nextben, a városban egyedülálló módon. Falatra szelt wagyut és angust kapsz, az asztalodra pedig faszenes shichirin grillt: te magad sütöd, pontosan úgy, ahogy a legjobban szereted.</p>
+        <p data-hu="A faszénparázs eddig is a konyhánk védjegye volt, most viszont új szintre emeljük az élményt." data-en="Charcoal has always been our kitchen's signature — now we're taking the experience to a new level." data-de="Holzkohle war schon immer das Markenzeichen unserer Küche — jetzt heben wir das Erlebnis auf ein neues Niveau.">A faszénparázs eddig is a konyhánk védjegye volt, most viszont új szintre emeljük az élményt.</p>
+      </div>
+      <div class="mission-figure reveal">
+        <img src="/file/yakiniku-1.jpg" alt="Yakiniku a Next Bistróban: wagyu és angus falatok asztali faszenes grillen" loading="lazy">
+        <div class="tag">Yakiniku · Wagyu &amp; Angus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band menu-band" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-hu="Ebédmenü · Hétköznap 11:30–13:30" data-en="Lunch · Weekdays 11:30–13:30" data-de="Mittagsmenü · Wochentags 11:30–13:30">Ebédmenü · Hétköznap 11:30–13:30</span>
+      <h2 data-hu="A <em>mai</em> ebédmenü" data-en-html="Today's <em>lunch</em>" data-de-html="Das <em>heutige</em> Mittagsmenü">A <em>mai</em> ebédmenü</h2>
+      <p data-hu="A Next Bistro Debrecenben, a Nagyerdőn minden hétköznap 11:30 és 13:30 között kétfogásos ebédmenüt kínál: naponta változó levessel és főétellel, hetente frissülő kínálattal. Hétvégén à la carte étlapunkkal várunk." data-en="Next Bistro in Debrecen serves a two-course lunch menu on weekdays between 11:30 and 13:30 — a daily soup and main course, refreshed weekly. On weekends we serve à la carte." data-de="Das Next Bistro in Debrecen bietet werktags zwischen 11:30 und 13:30 Uhr ein zweigängiges Mittagsmenü: täglich wechselnde Suppe und Hauptgericht, wöchentlich neu. Am Wochenende servieren wir à la carte.">A Next Bistro Debrecenben, a Nagyerdőn minden hétköznap 11:30 és 13:30 között kétfogásos ebédmenüt kínál: naponta változó levessel és főétellel, hetente frissülő kínálattal. Hétvégén à la carte étlapunkkal várunk.</p>
+      <p class="menu-meta" id="menuMeta"></p>
+    </div>
+    <div class="days" id="daysGrid"></div>
+    <p class="menu-note" data-hu="Napi menü hétfőtől péntekig." data-en="The menu always shows the rest of the week from today. Weekends are à la carte." data-de="Das Menü zeigt ab heute immer die restlichen Angebote der Woche. Am Wochenende erwarten wir Sie à la carte.">Napi menü hétfőtől péntekig.</p>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section class="reserve" id="foglalas">
+  <div class="wrap">
+    <span class="eyebrow" data-hu="Szeretettel várunk" data-en="Reserve" data-de="Reservieren">Szeretettel várunk</span>
+    <h2 style="margin-top:16px" data-hu="Foglalj <em>asztalt</em>" data-en-html="Save your <em>seat</em>" data-de-html="Sichern Sie sich <em>Ihren Platz</em>">Foglalj <em>asztalt</em></h2>
+    <p data-hu="Válaszd ki a napot, az időpontot és a létszámot, a többi már csak egy perc. Hétköznap esténként érdemes előre foglalni." data-en="Pick a day, a time and your party size — the rest takes a minute. Booking ahead is wise on weekday evenings." data-de="Wählen Sie Tag, Uhrzeit und Personenzahl — der Rest dauert eine Minute. An Wochentagabenden lohnt sich eine Reservierung im Voraus.">Válaszd ki a napot, az időpontot és a létszámot, a többi már csak egy perc. Hétköznap esténként érdemes előre foglalni.</p>
+
+    <div class="book reveal">
+      <div class="book-row">
+        <span class="book-label" data-hu="Melyik napra?" data-en="Which day?" data-de="Welcher Tag?">Melyik napra?</span>
+        <input type="date" id="bookDate" class="bdate" aria-label="Dátum">
+      </div>
+      <div class="book-cols book-row">
+        <div>
+          <span class="book-label" data-hu="Időpont" data-en="Time" data-de="Uhrzeit">Időpont</span>
+          <div class="book-select"><select id="bookTime"></select></div>
+        </div>
+        <div>
+          <span class="book-label" data-hu="Létszám" data-en="Guests" data-de="Personen">Létszám</span>
+          <div class="book-guests">
+            <button type="button" id="bookMinus" aria-label="Kevesebb">−</button>
+            <span class="bg-num" id="bookGuests">2</span>
+            <button type="button" id="bookPlus" aria-label="Több">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="book-foot">
+        <span class="book-summary" id="bookSummary"></span>
+        <button type="button" class="btn-gold" id="bookGo" data-hu="Tovább a foglaláshoz" data-en="Continue to booking" data-de="Weiter zur Reservierung">Tovább a foglaláshoz</button>
+      </div>
+    </div>
+
+    <p class="book-alt" data-hu-html="Nagyobb társaság vagy különleges alkalom? Hívj minket: <a href='tel:+36203491130'>+36 20 349 1130</a>" data-en-html="Larger group or a special occasion? Call us: <a href='tel:+36203491130'>+36 20 349 1130</a>" data-de-html="Größere Gruppe oder besonderer Anlass? Rufen Sie uns an: <a href='tel:+36203491130'>+36 20 349 1130</a>">Nagyobb társaság vagy különleges alkalom? Hívj minket: <a href="tel:+36203491130">+36 20 349 1130</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section class="band" id="gyik">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-hu="Jó, ha tudod" data-en="Good to know" data-de="Gut zu wissen">Jó, ha tudod</span>
+      <h2 style="margin-top:16px" data-hu="Gyakori <em>kérdések</em>" data-en-html="Frequent <em>questions</em>" data-de-html="Häufige <em>Fragen</em>">Gyakori <em>kérdések</em></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Kell asztalt foglalni?" data-en="Do I need a reservation?" data-de="Muss ich reservieren?">Kell asztalt foglalni?</div>
+        <div class="faq-a" data-hu-html="Ajánlott, különösen hétköznap estére és hétvégére. Foglalni <a href='#foglalas'>online, pár kattintással</a> vagy telefonon lehet: <a href='tel:+36203491130'>+36 20 349 1130</a>." data-en-html="Recommended, especially for weekday evenings and weekends. Book <a href='#foglalas'>online in a few clicks</a> or by phone: <a href='tel:+36203491130'>+36 20 349 1130</a>." data-de-html="Empfohlen, besonders an Wochentagabenden und am Wochenende. Reservieren Sie <a href='#foglalas'>online</a> oder telefonisch: <a href='tel:+36203491130'>+36 20 349 1130</a>.">Ajánlott, különösen hétköznap estére és hétvégére. Foglalni <a href="#foglalas">online, pár kattintással</a> vagy telefonon lehet: <a href="tel:+36203491130">+36 20 349 1130</a>.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Hol található a Next Bistro?" data-en="Where is Next Bistro located?" data-de="Wo befindet sich das Next Bistro?">Hol található a Next Bistro?</div>
+        <div class="faq-a" data-hu="Debrecenben, a Nagyerdő szomszédságában: Bólyai utca 2., 4032." data-en="In Debrecen, next to the Nagyerdő city forest: Bólyai utca 2, 4032." data-de="In Debrecen, in der Nähe des Stadtwaldes Nagyerdő: Bólyai utca 2, 4032.">Debrecenben, a Nagyerdő szomszédságában: Bólyai utca 2., 4032.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Milyen konyhát visz a Next Bistro?" data-en="What kind of cuisine does Next Bistro serve?" data-de="Welche Küche bietet das Next Bistro?">Milyen konyhát visz a Next Bistro?</div>
+        <div class="faq-a" data-hu="Modern magyar bisztrókonyhát, szezonális alapanyagokra építve — klasszikus ízek mai elkészítésben." data-en="Modern Hungarian bistro cuisine built on seasonal ingredients — classic flavours with a contemporary touch." data-de="Moderne ungarische Bistroküche auf Basis saisonaler Zutaten — klassische Aromen zeitgemäß zubereitet.">Modern magyar bisztrókonyhát, szezonális alapanyagokra építve — klasszikus ízek mai elkészítésben.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Honnan érkeznek az alapanyagok?" data-en="Where do the ingredients come from?" data-de="Woher stammen die Zutaten?">Honnan érkeznek az alapanyagok?</div>
+        <div class="faq-a" data-hu="A prémium alapanyagok jelentős része a párizsi Rungis piacról — Európa legnagyobb gasztronómiai piacáról — érkezik. A steakek uruguayi és amerikai angusból, valamint magyar Hortobágy Angusból készülnek, a borjúhús Ausztriából jön. A tésztáinkat és mártásainkat házilag készítjük." data-en="Much of our premium produce arrives from the Rungis market in Paris — Europe's largest gastronomic market. Our steaks are made from Uruguayan and US angus as well as Hungarian Hortobágy Angus, and our veal comes from Austria. Pastas and sauces are made in-house." data-de="Ein Großteil unserer Premium-Zutaten stammt vom Pariser Rungis-Markt — Europas größtem Gastronomiemarkt. Unsere Steaks entstehen aus uruguayischem und amerikanischem Angus sowie ungarischem Hortobágy-Angus, das Kalbfleisch kommt aus Österreich. Pasta und Saucen sind hausgemacht.">A prémium alapanyagok jelentős része a párizsi Rungis piacról — Európa legnagyobb gasztronómiai piacáról — érkezik. A steakek uruguayi és amerikai angusból, valamint magyar Hortobágy Angusból készülnek, a borjúhús Ausztriából jön. A tésztáinkat és mártásainkat házilag készítjük.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Mit találok az à la carte étlapon?" data-en="What's on the à la carte menu?" data-de="Was steht auf der À-la-carte-Karte?">Mit találok az à la carte étlapon?</div>
+        <div class="faq-a" data-hu-html="Újragondolt magyar klasszikusokat és nemzetközi ízeket, faszénparázson sült prémium steakeket, szezonális ajánlatot, saját desszerteket és válogatott borlapot. Az étlap évente többször megújul — a teljes kínálat <a href='#etlap'>itt böngészhető</a>." data-en-html="Reimagined Hungarian classics and international flavours, premium charcoal-grilled steaks, a seasonal selection, house desserts and a curated wine list. The menu is renewed several times a year — browse it <a href='#etlap'>here</a>." data-de-html="Neu gedachte ungarische Klassiker und internationale Aromen, über Holzkohle gegrillte Premium-Steaks, saisonale Empfehlungen, hausgemachte Desserts und eine kuratierte Weinkarte. Die Karte finden Sie <a href='#etlap'>hier</a>.">Újragondolt magyar klasszikusokat és nemzetközi ízeket, faszénparázson sült prémium steakeket, szezonális ajánlatot, saját desszerteket és válogatott borlapot. Az étlap évente többször megújul — a teljes kínálat <a href="#etlap">itt böngészhető</a>.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Mi az a yakiniku, és kipróbálhatom a Nextben?" data-en="What is yakiniku, and can I try it at Next?" data-de="Was ist Yakiniku, und kann ich es im Next ausprobieren?">Mi az a yakiniku, és kipróbálhatom a Nextben?</div>
+        <div class="faq-a" data-hu="Igen — a yakiniku a japán asztali grillezés: falatra szelt wagyu és angus húsokat sütsz magadnak az asztalodra készített faszenes shichirin grillen. Debrecenben egyedülálló élmény, a kínálat pedig hamarosan két főre összeállított grilltálakkal is bővül." data-en="Yes — yakiniku is Japanese tabletop grilling: you cook bite-sized cuts of wagyu and angus yourself on a charcoal shichirin grill set on your table. It's a one-of-a-kind experience in Debrecen, and the selection will soon expand with grill platters composed for two." data-de="Ja — Yakiniku ist japanisches Grillen am Tisch: Sie grillen mundgerecht geschnittenes Wagyu und Angus selbst auf einem Shichirin-Holzkohlegrill an Ihrem Tisch. In Debrecen ein einzigartiges Erlebnis — bald ergänzt durch Grillplatten für zwei Personen.">Igen — a yakiniku a japán asztali grillezés: falatra szelt wagyu és angus húsokat sütsz magadnak az asztalodra készített faszenes shichirin grillen. Debrecenben egyedülálló élmény, a kínálat pedig hamarosan két főre összeállított grilltálakkal is bővül.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Van reggeli a Next Bistróban?" data-en="Is breakfast served at Next Bistro?" data-de="Gibt es Frühstück im Next Bistro?">Van reggeli a Next Bistróban?</div>
+        <div class="faq-a" data-hu-html="Igen — minden nap 8:30 és 11:00 között reggelivel várunk. A teljes kínálat <a href='reggeli.html'>itt böngészhető</a>." data-en-html="Yes — we serve breakfast every day between 8:30 and 11:00. The full selection is <a href='reggeli.html'>here</a>." data-de-html="Ja — Frühstück servieren wir täglich zwischen 8:30 und 11:00 Uhr. Das gesamte Angebot finden Sie <a href='reggeli.html'>hier</a>.">Igen — minden nap 8:30 és 11:00 között reggelivel várunk. A teljes kínálat <a href="reggeli.html">itt böngészhető</a>.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Van ebédmenü a Next Bistróban?" data-en="Does Next Bistro have a lunch menu?" data-de="Gibt es im Next Bistro ein Mittagsmenü?">Van ebédmenü a Next Bistróban?</div>
+        <div class="faq-a" data-hu-html="Igen, minden hétköznap 11:30 és 13:30 között kétfogásos ebédmenüt kínálunk: naponta változó leves és főétel, hetente frissülő kínálattal. Az aktuális hét menüje <a href='#menu'>itt található</a>." data-en-html="Yes — every weekday between 11:30 and 13:30 we serve a two-course lunch menu: a daily soup and main course, refreshed weekly. This week's menu is <a href='#menu'>here</a>." data-de-html="Ja — werktags zwischen 11:30 und 13:30 Uhr servieren wir ein zweigängiges Mittagsmenü: täglich wechselnde Suppe und Hauptgericht. Das aktuelle Menü finden Sie <a href='#menu'>hier</a>.">Igen, minden hétköznap 11:30 és 13:30 között kétfogásos ebédmenüt kínálunk: naponta változó leves és főétel, hetente frissülő kínálattal. Az aktuális hét menüje <a href="#menu">itt található</a>.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Hétvégén is van ebédmenü?" data-en="Is there a lunch menu on weekends?" data-de="Gibt es am Wochenende ein Mittagsmenü?">Hétvégén is van ebédmenü?</div>
+        <div class="faq-a" data-hu="Nincs — hétvégén à la carte étlapunkkal várunk, az ebédmenü hétfőtől péntekig él." data-en="No — on weekends we serve à la carte; the lunch menu runs Monday to Friday." data-de="Nein — am Wochenende servieren wir à la carte; das Mittagsmenü gibt es von Montag bis Freitag.">Nincs — hétvégén à la carte étlapunkkal várunk, az ebédmenü hétfőtől péntekig él.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Van parkolási lehetőség?" data-en="Is parking available?" data-de="Gibt es Parkmöglichkeiten?">Van parkolási lehetőség?</div>
+        <div class="faq-a" data-hu="Korlátozott számban saját parkolóhelyeink is vannak, a környéken pedig — a Bólyai utcán és az Egyetem sugárúton — fizetős utcai parkolás érhető el." data-en="We have a limited number of our own parking spaces; paid street parking is available nearby on Bólyai utca and Egyetem sugárút." data-de="Wir verfügen über eine begrenzte Anzahl eigener Parkplätze; in der Umgebung — Bólyai utca und Egyetem sugárút — gibt es gebührenpflichtige Straßenparkplätze.">Korlátozott számban saját parkolóhelyeink is vannak, a környéken pedig — a Bólyai utcán és az Egyetem sugárúton — fizetős utcai parkolás érhető el.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Vannak vegetáriánus vagy mentes opciók?" data-en="Are there vegetarian or allergen-free options?" data-de="Gibt es vegetarische oder allergenfreie Optionen?">Vannak vegetáriánus vagy mentes opciók?</div>
+        <div class="faq-a" data-hu="Igen — az étlapon vegetáriánus és mentes fogások is szerepelnek, és a konyha kérésre igyekszik alkalmazkodni az egyéni igényekhez." data-en="Yes — the menu includes vegetarian and allergen-free dishes, and the kitchen is happy to accommodate individual needs on request." data-de="Ja — die Karte umfasst auch vegetarische und allergenfreie Gerichte, und die Küche geht auf Wunsch gerne auf individuelle Bedürfnisse ein.">Igen — az étlapon vegetáriánus és mentes fogások is szerepelnek, és a konyha kérésre igyekszik alkalmazkodni az egyéni igényekhez.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Lehet ajándékutalványt venni?" data-en="Can I buy a gift voucher?" data-de="Kann ich einen Geschenkgutschein kaufen?">Lehet ajándékutalványt venni?</div>
+        <div class="faq-a" data-hu="Igen — 10 000, 20 000, 30 000 és 50 000 Ft értékben, online. Az utalvány e-mailben érkezik, a vásárlástól számított egy évig érvényes." data-en="Yes — for 10,000, 20,000, 30,000 or 50,000 HUF, online. The voucher arrives by e-mail and is valid for one year from purchase." data-de="Ja — im Wert von 10.000, 20.000, 30.000 oder 50.000 Ft, online. Der Gutschein kommt per E-Mail und ist ein Jahr ab Kauf gültig.">Igen — 10 000, 20 000, 30 000 és 50 000 Ft értékben, online. Az utalvány e-mailben érkezik, a vásárlástól számított egy évig érvényes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-hu="Kutyabarát a Next Bistro?" data-en="Is Next Bistro dog-friendly?" data-de="Ist das Next Bistro hundefreundlich?">Kutyabarát a Next Bistro?</div>
+        <div class="faq-a" data-hu="Igen — négylábú kedvenceddel is szeretettel várunk." data-en="Yes — your four-legged friend is welcome too." data-de="Ja — auch Ihr vierbeiniger Freund ist herzlich willkommen.">Igen — négylábú kedvenceddel is szeretettel várunk.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="kapcsolat">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="logo-mark foot-logo"></span>
+        <p data-hu="Modern magyar bisztrókonyha a Nagyerdőn." data-en="Modern Hungarian bistro cuisine by the Nagyerdő." data-de="Moderne ungarische Bistroküche am Nagyerdő.">Modern magyar bisztrókonyha a Nagyerdőn.</p>
+        <a href="ajandekutalvany.html" style="display:inline-block;margin-top:14px;color:var(--gold);font-size:14px;border-bottom:1px solid var(--gold-line);padding-bottom:2px" data-hu="Ajándékutalvány vásárlása" data-en="Buy a gift voucher" data-de="Geschenkgutschein kaufen">Ajándékutalvány vásárlása</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-hu="Kapcsolat" data-en="Contact" data-de="Kontakt">Kapcsolat</h4>
+        <p>4032 Debrecen,<br>Bólyai utca 2.</p>
+        <a href="tel:+36203491130">+36 20 349 1130</a>
+        <a href="mailto:nextbistrodebrecen@gmail.com">nextbistrodebrecen@gmail.com</a>
+      </div>
+      <div class="foot-col">
+        <h4 data-hu="Nyitvatartás" data-en="Opening hours" data-de="Öffnungszeiten">Nyitvatartás</h4>
+        <div id="hoursList"></div>
+        <p style="margin-top:12px;font-size:12.5px;color:var(--cream-dim);letter-spacing:.2px" data-hu="Reggeli: minden nap 8:30–11:00<br>Ebédmenü: hétköznap 11:30–13:30" data-en="Breakfast: daily 8:30–11:00<br>Lunch menu: weekdays 11:30–13:30" data-de="Frühstück: täglich 8:30–11:00<br>Mittagsmenü: werktags 11:30–13:30">Reggeli: minden nap 8:30–11:00<br>Ebédmenü: hétköznap 11:30–13:30</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Next Bistro · <a href="#" id="nb-cookie-ujra" style="display:inline;color:inherit" data-hu="Süti-beállítások" data-en="Cookie settings" data-de="Cookie-Einstellungen">Süti-beállítások</a> · <a href="#gyik" style="display:inline;color:inherit" data-hu="GYIK" data-en="FAQ" data-de="FAQ">GYIK</a> · <a href="rolunk-irtak.html" style="display:inline;color:inherit" data-hu="Rólunk írták" data-en="Press" data-de="Presse">Rólunk írták</a> · <a href="adatvedelmi.html" style="display:inline;color:inherit" data-hu="Adatkezelés" data-en="Privacy" data-de="Datenschutz">Adatkezelés</a> · <a href="https://click-kraft.com/" rel="noopener" target="_blank" style="display:inline;color:inherit" data-hu="Weboldal: Click-Kraft" data-en="Website by Click-Kraft" data-de="Webdesign: Click-Kraft">Weboldal: Click-Kraft</a></span>
+      <span>
+        <a href="https://www.instagram.com/nextbistrodebrecen/" style="display:inline;margin-right:16px">Instagram</a>
+        <a href="https://www.facebook.com/Next-Bistro-103382268060038" style="display:inline">Facebook</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   NAPI EBÉDMENÜ  —  a közzétett Google Táblázatból töltődik,
+   közvetlenül a böngészőben, minden oldalbetöltéskor.
+   A MENU_CSV_URL a táblázat közzétett CSV-linkje (a táblázatban:
+   Fájl → Megosztás → Közzététel az interneten → Ebédmenü lap → .csv).
+   ============================================================ */
+const MENU_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQYkezQoB9l5OmUr7-BGVseyys9urh_8eXfbLsjsP_Z8MPwUcbm4FLNCKLnPjU2_nuZ-2QgFH0bjw3i/pub?gid=0&single=true&output=csv";
+
+const HETI_MENU = {
+  1: { nap: "Hétfő",     en: "Monday",    de: "Montag",     leves: "", fo: "" },
+  2: { nap: "Kedd",      en: "Tuesday",   de: "Dienstag",   leves: "", fo: "" },
+  3: { nap: "Szerda",    en: "Wednesday", de: "Mittwoch",   leves: "", fo: "" },
+  4: { nap: "Csütörtök", en: "Thursday",  de: "Donnerstag", leves: "", fo: "" },
+  5: { nap: "Péntek",    en: "Friday",    de: "Freitag",    leves: "", fo: "" }
+};
+
+/* — a táblázat beolvasása és frissesség-ellenőrzése — */
+const menuNorm = s => (s || "").toString().trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+function menuCsvParse(text) {
+  const rows = []; let row = [], cell = "", inQ = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (inQ) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') inQ = false;
+      else cell += c;
+    } else if (c === '"') inQ = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); cell = "";
+      if (row.some(x => x.trim() !== "")) rows.push(row);
+      row = [];
+    } else cell += c;
+  }
+  row.push(cell);
+  if (row.some(x => x.trim() !== "")) rows.push(row);
+  return rows;
+}
+
+// Rugalmas dátumértelmezés: 2026.07.06 / 2026. 07. 06. / 2026-07-06 / 06.07.2026
+function menuParseDatum(s) {
+  const sz = (s || "").match(/\d+/g);
+  if (!sz || sz.length < 3) return null;
+  let ev, ho, nap;
+  if (sz[0].length === 4) { ev = +sz[0]; ho = +sz[1]; nap = +sz[2]; }
+  else if (sz[2].length === 4) { ev = +sz[2]; ho = +sz[1]; nap = +sz[0]; }
+  else return null;
+  if (ho > 12 && nap <= 12) { const t = ho; ho = nap; nap = t; }
+  const d = new Date(ev, ho - 1, nap);
+  return isNaN(d) ? null : d;
+}
+
+function menuHetfoje(d) {
+  const x = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  x.setDate(x.getDate() - ((x.getDay() + 6) % 7));
+  return x;
+}
+
+const MENU_VEGE = 13.5; // az ebédmenü vége (13:30) — ez után a mai nap már nem jelenik meg
+
+// Melyik hét menüje kell: hétköznap az aktuális; hétvégén ÉS pénteken az
+// ebédmenü zárása után már a következő (a rács is így mutat)
+function menuKellHetfo() {
+  const ma = new Date();
+  const h = menuHetfoje(ma);
+  const ora = ma.getHours() + ma.getMinutes() / 60;
+  if (ma.getDay() === 0 || ma.getDay() === 6 || (ma.getDay() === 5 && ora >= MENU_VEGE)) h.setDate(h.getDate() + 7);
+  return h;
+}
+
+async function menuBetoltes() {
+  if (!MENU_CSV_URL) return;
+  try {
+    const res = await fetch(MENU_CSV_URL, { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const rows = menuCsvParse(await res.text());
+    const head = rows[0].map(menuNorm);
+    const iNap = head.findIndex(h => h.startsWith("nap"));
+    const iLev = head.findIndex(h => h.startsWith("leves"));
+    const iFo  = head.findIndex(h => h.startsWith("foetel") || h.startsWith("fo"));
+    const iHet = head.findIndex(h => h.startsWith("het"));
+    if (iNap < 0 || iLev < 0 || iFo < 0) throw new Error("hiányzó oszlop");
+
+    // frissesség: a táblázat hete egyezik-e a megjelenítendő héttel
+    if (iHet >= 0) {
+      const beirt = rows.slice(1).map(r => menuParseDatum(r[iHet])).find(Boolean);
+      if (beirt && menuHetfoje(beirt).getTime() !== menuKellHetfo().getTime()) {
+        buildMenu(); // elavult vagy előre beírt hét → "hamarosan frissül" marad
+        return;
+      }
+    }
+
+    for (const r of rows.slice(1)) {
+      for (const k in HETI_MENU) {
+        if (menuNorm(HETI_MENU[k].nap) === menuNorm(r[iNap])) {
+          HETI_MENU[k].leves = (r[iLev] || "").trim();
+          HETI_MENU[k].fo = (r[iFo] || "").trim();
+        }
+      }
+    }
+  } catch (e) {
+    console.warn("A menü nem tölthető be a táblázatból:", e.message);
+  }
+  buildMenu();
+}
+
+const HONAP = ["január","február","március","április","május","június","július","augusztus","szeptember","október","november","december"];
+let LANG = "hu";
+
+function buildMenu() {
+  const grid = document.getElementById("daysGrid");
+  const meta = document.getElementById("menuMeta");
+  const now = new Date();
+  const dow = now.getDay(); // 0=vas ... 6=szo
+  grid.innerHTML = "";
+
+  const ora = now.getHours() + now.getMinutes() / 60;
+  const maiLezart = dow >= 1 && dow <= 5 && ora >= MENU_VEGE; // a mai menü már véget ért
+  const hetvege = (dow === 0 || dow === 6);
+  const elonezet = hetvege || (dow === 5 && maiLezart); // a jövő hetet mutatjuk
+  // Mely napokat mutassuk: hétköznap a mai naptól (13:30 után a holnapitól)
+  // péntekig; hétvégén és péntek délutántól a teljes jövő hét.
+  let napok = [];
+  if (!elonezet) {
+    for (let d = (maiLezart ? dow + 1 : dow); d <= 5; d++) napok.push(d);
+  } else {
+    napok = [1,2,3,4,5];
+  }
+
+  // ha egyetlen megjelenítendő napnak sincs étele (pl. a heti frissítés még nem történt meg),
+  // a rács helyett egy visszafogott üzenet jelenik meg
+  const mindenUres = napok.every(d => { const m = HETI_MENU[d]; return !m.leves && !m.fo; });
+  if (mindenUres) {
+    const cell = document.createElement("div");
+    cell.className = "day weekend-hint";
+    cell.style.minHeight = "140px";
+    const msg = LANG==="hu" ? "A heti menü hamarosan frissül — hívj minket bátran: +36 20 349 1130"
+      : (LANG==="en" ? "This week's menu is being updated — feel free to call us: +36 20 349 1130"
+      : "Das Wochenmenü wird gerade aktualisiert — rufen Sie uns gerne an: +36 20 349 1130");
+    cell.innerHTML = `<div class="dish">${msg}</div>`;
+    grid.appendChild(cell);
+    if (hetvege) {
+      meta.innerHTML = LANG==="hu" ? `Ma <strong>hétvége</strong> van — à la carte várunk.` : (LANG==="en" ? `It's the <strong>weekend</strong> — we're à la carte today.` : `Heute ist <strong>Wochenende</strong> — wir sind à la carte.`);
+    } else if (elonezet || maiLezart) {
+      meta.innerHTML = LANG==="hu" ? `A mai ebédmenü már <strong>lezárult</strong> — à la carte várunk tovább.` : (LANG==="en" ? `Today's lunch service has <strong>ended</strong> — we're à la carte for the rest of the day.` : `Das heutige Mittagsmenü ist <strong>beendet</strong> — wir servieren weiter à la carte.`);
+    } else meta.innerHTML = "";
+    updateMenuJsonLd([], hetvege);
+    return;
+  }
+
+  // dátum-hozzárendelés az adott naphoz ezen a héten (vagy jövő héten hétvégén)
+  napok.forEach((d, i) => {
+    const m = HETI_MENU[d];
+    const cell = document.createElement("div");
+    cell.className = "day" + (!elonezet && !maiLezart && d === dow ? " today" : "");
+    const dateObj = dateForDow(now, d, elonezet);
+    const dstr = dateObj.getDate() + ". " + HONAP[dateObj.getMonth()];
+    const hianyzik = !m.leves && !m.fo;
+    const hamarosan = LANG==="hu" ? "Hamarosan" : (LANG==="en" ? "Coming soon" : "Folgt in Kürze");
+    cell.innerHTML = `
+      <div class="dname">${LANG==="hu"? m.nap : (LANG==="en"? m.en : m.de)}</div>
+      <div class="ddate">${dstr}</div>
+      ${hianyzik
+        ? `<div class="course"><div class="dish" style="font-style:italic;color:var(--cream-dim)">${hamarosan}</div></div>`
+        : `<div class="course"><div class="label">${LANG==="hu"?"Leves":(LANG==="en"?"Soup":"Suppe")}</div><div class="dish">${m.leves || "—"}</div></div>
+           <div class="course"><div class="label">${LANG==="hu"?"Főétel":(LANG==="en"?"Main":"Hauptgericht")}</div><div class="dish">${m.fo || "—"}</div></div>`}
+    `;
+    grid.appendChild(cell);
+  });
+
+  if (hetvege) {
+    if (LANG==="hu") meta.innerHTML = `Ma <strong>hétvége</strong> van — à la carte várunk. Íme a <strong>jövő heti</strong> ebédmenü:`;
+    else if (LANG==="en") meta.innerHTML = `It's the <strong>weekend</strong> — we're à la carte today. Here's <strong>next week's</strong> lunch:`;
+    else meta.innerHTML = `Heute ist <strong>Wochenende</strong> — wir sind à la carte. Hier das Mittagsmenü der <strong>nächsten Woche</strong>:`;
+  } else if (elonezet) {
+    if (LANG==="hu") meta.innerHTML = `A mai ebédmenü <strong>lezárult</strong> — íme a <strong>jövő heti</strong> kínálat:`;
+    else if (LANG==="en") meta.innerHTML = `Today's lunch has <strong>ended</strong> — here's <strong>next week's</strong> menu:`;
+    else meta.innerHTML = `Das heutige Mittagsmenü ist <strong>beendet</strong> — hier das Menü der <strong>nächsten Woche</strong>:`;
+  } else if (maiLezart) {
+    if (LANG==="hu") meta.innerHTML = `A mai ebédmenü már <strong>lezárult</strong> — a hét további ajánlatai:`;
+    else if (LANG==="en") meta.innerHTML = `Today's lunch has <strong>ended</strong> — the rest of this week:`;
+    else meta.innerHTML = `Das heutige Mittagsmenü ist <strong>beendet</strong> — die restlichen Angebote der Woche:`;
+  } else {
+    const today = HETI_MENU[dow];
+    if (LANG==="hu") meta.innerHTML = `Ma <strong>${today.nap}</strong> — a hét hátralévő ajánlatai:`;
+    else if (LANG==="en") meta.innerHTML = `Today is <strong>${today.en}</strong> — the rest of this week:`;
+    else meta.innerHTML = `Heute ist <strong>${today.de}</strong> — die restlichen Angebote der Woche:`;
+  }
+
+  updateMenuJsonLd(napok, hetvege);
+}
+
+function dateForDow(now, targetDow, nextWeek) {
+  const d = new Date(now);
+  const cur = now.getDay();
+  let diff = targetDow - cur;
+  if (nextWeek) { // következő hét adott napja
+    diff = (targetDow - cur + 7) % 7; if (diff === 0) diff = 7;
+    // ha hétvégén nézzük a jövő hetet, a hétfő legyen a legközelebbi hétfő
+  }
+  d.setDate(now.getDate() + diff);
+  return d;
+}
+
+/* A Google által olvasott Menu strukturált adat frissítése a látható napokkal */
+function updateMenuJsonLd(napok, hetvege) {
+  const items = napok
+    .filter(d => HETI_MENU[d].leves || HETI_MENU[d].fo)
+    .map(d => {
+    const m = HETI_MENU[d];
+    return {
+      "@type": "MenuSection",
+      "name": m.nap,
+      "hasMenuItem": [
+        m.leves ? { "@type": "MenuItem", "name": m.leves } : null,
+        m.fo ? { "@type": "MenuItem", "name": m.fo } : null
+      ].filter(Boolean)
+    };
+  });
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "Menu",
+    "name": "Heti ebédmenü",
+    "description": "Napi ebédmenü hétköznap 11:30–13:30 között.",
+    "hasMenuSection": items
+  };
+  document.getElementById("menu-jsonld").textContent = JSON.stringify(data);
+}
+
+/* Nyitvatartás + a mai nap kiemelése */
+const NYITVA = [
+{%- set rov = { "Hétfő": ["Mon","Mo"], "Kedd": ["Tue","Di"], "Szerda": ["Wed","Mi"], "Csütörtök": ["Thu","Do"], "Péntek": ["Fri","Fr"], "Szombat": ["Sat","Sa"], "Vasárnap": ["Sun","So"] } %}
+{%- for n in nyitvatartas.napok %}
+  { hu:"{{ n.nap }}", en:"{{ rov[n.nap][0] }}", de:"{{ rov[n.nap][1] }}", t:"{% if n.nyitva %}{{ n.nyit }}–{{ n.zar }}{% else %}zárva{% endif %}" }{% if not loop.last %},{% endif %}
+{%- endfor %}
+];
+function buildHours() {
+  const box = document.getElementById("hoursList");
+  const todayIdx = (new Date().getDay() + 6) % 7; // 0=hétfő
+  box.innerHTML = NYITVA.map((r,i)=>
+    `<div class="hours-row ${i===todayIdx?'now':''}"><span>${LANG==="hu"?r.hu:(LANG==="en"?r.en:r.de)}</span><span>${r.t}</span></div>`
+  ).join("");
+}
+
+/* Nyelvváltás — a jelölt szövegeket cseréli */
+function setLang(lang) {
+  LANG = lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-hu]").forEach(el=>{
+    const v = el.getAttribute("data-"+lang); if (v!==null) el.innerHTML = v;
+  });
+  document.querySelectorAll("[data-hu-html],[data-en-html]").forEach(el=>{
+    const v = el.getAttribute("data-"+lang+"-html"); if (v!==null) el.innerHTML = v;
+  });
+  document.querySelectorAll(".lang button").forEach(b=> b.classList.toggle("active", b.dataset.lang===lang));
+  buildMenu(); buildHours(); buildBooking();
+}
+
+/* ============================================================
+   ASZTALFOGLALÁS  —  arculatos első lépés, Eveve-átadással.
+   ({datum} = ÉÉÉÉ-HH-NN, {ido} = ÓÓ:PP, {fo} = létszám)
+   ============================================================ */
+const FOGLALAS = {
+  // Eveve-foglalóform — a covers/date/time előre kitölti a widget választását
+  eveveSablon: "https://uk.eveve.com/web/form?est=NextBistroDebrecen&lang={nyelv}&covers={fo}&date={datum}&time={ido}",
+  tartalek: "https://www.google.com/maps/reserve/v/dine/c/g8dVuiG4zK0",
+  // Utolsó foglalható időpont: zárás előtt 90 perccel
+  zaras: { 0: 22, 1: 22, 2: 22, 3: 22, 4: 22, 5: 24, 6: 24 }, // getDay() szerint
+  kezdes: 11.5
+};
+const BOOK = { datum: null, ido: null, fo: 2 };
+const NAPNEV = {
+  hu: ["Vasárnap","Hétfő","Kedd","Szerda","Csütörtök","Péntek","Szombat"],
+  en: ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+  de: ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"]
+};
+
+function idopontok(d) {
+  const utolso = FOGLALAS.zaras[d.getDay()] - 1.5;
+  const list = [];
+  for (let t = FOGLALAS.kezdes; t <= utolso; t += 0.5) {
+    const h = Math.floor(t), m = (t % 1) ? "30" : "00";
+    list.push(String(h).padStart(2,"0") + ":" + m);
+  }
+  // ha ma van kiválasztva, a már elmúlt (és a következő 1 órán belüli) időpontok kiesnek
+  const now = new Date();
+  if (d.toDateString() === now.toDateString()) {
+    const hatar = now.getHours() + now.getMinutes()/60 + 1;
+    return list.filter(t => (parseInt(t) + (t.endsWith("30") ? .5 : 0)) >= hatar);
+  }
+  return list;
+}
+
+function buildBooking() {
+  const dateInput = document.getElementById("bookDate");
+  if (!dateInput) return;
+  const now = new Date();
+  // ha mára már nincs foglalható időpont, holnaptól indulunk
+  let start = new Date(now);
+  if (idopontok(now).length === 0) start.setDate(start.getDate() + 1);
+  if (!BOOK.datum || BOOK.datum < start) BOOK.datum = new Date(start);
+
+  const iso = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  const max = new Date(now); max.setDate(now.getDate() + 90); // 90 napra előre
+  dateInput.min = iso(start);
+  dateInput.max = iso(max);
+  dateInput.value = iso(BOOK.datum);
+  dateInput.onchange = () => {
+    if (!dateInput.value) return;
+    const [ev, ho, nap] = dateInput.value.split("-").map(Number);
+    const valasztott = new Date(ev, ho - 1, nap);
+    // a min/max-ot a natív mező érvényesíti, de kézi gépelés ellen is védünk
+    if (valasztott < start) { dateInput.value = iso(start); BOOK.datum = new Date(start); }
+    else if (valasztott > max) { dateInput.value = iso(max); BOOK.datum = max; }
+    else BOOK.datum = valasztott;
+    frissitIdopontok();
+  };
+
+  function frissitIdopontok() {
+    const sel = document.getElementById("bookTime");
+    const slots = idopontok(BOOK.datum);
+    const megvolt = BOOK.ido;
+    sel.innerHTML = slots.map(t => `<option value="${t}">${t}</option>`).join("");
+    if (megvolt && slots.includes(megvolt)) sel.value = megvolt;
+    BOOK.ido = sel.value;
+    sel.onchange = ()=>{ BOOK.ido = sel.value; bookSummary(); };
+    document.getElementById("bookGuests").textContent = BOOK.fo;
+    document.getElementById("bookMinus").disabled = BOOK.fo <= 1;
+    document.getElementById("bookPlus").disabled = BOOK.fo >= 8;
+    bookSummary();
+  }
+  frissitIdopontok();
+}
+
+function bookSummary() {
+  const d = BOOK.datum;
+  const dstr = LANG==="hu"
+    ? `${NAPNEV.hu[d.getDay()]}, ${HONAP[d.getMonth()]} ${d.getDate()}.`
+    : (LANG==="de"
+      ? `${NAPNEV.de[d.getDay()]}, ${d.getDate()}.${d.getMonth()+1}.`
+      : `${NAPNEV.en[d.getDay()]}, ${d.getDate()}/${d.getMonth()+1}`);
+  const foStr = LANG==="hu" ? `${BOOK.fo} fő` : (LANG==="en" ? `${BOOK.fo} guest${BOOK.fo>1?"s":""}` : `${BOOK.fo} Pers.`);
+  document.getElementById("bookSummary").innerHTML = `<strong>${dstr}</strong> · <strong>${BOOK.ido || "—"}</strong> · <strong>${foStr}</strong>`;
+}
+
+function bookGo() {
+  let url = FOGLALAS.tartalek;
+  let eveveUt = false;
+  if (FOGLALAS.eveveSablon) {
+    const d = BOOK.datum;
+    const iso = d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+    // Az Eveve-form magyarul és angolul érhető el; a német látogató angol formot kap.
+    const formNyelv = LANG === "hu" ? "hu" : "en";
+    url = FOGLALAS.eveveSablon
+      .replaceAll("{nyelv}", formNyelv)
+      .replaceAll("{datum}", iso)
+      .replaceAll("{ido}", BOOK.ido)
+      .replaceAll("{fo}", BOOK.fo);
+    eveveUt = true;
+  }
+  // A foglalás ELINDÍTÁSÁT mérjük: az Eveve-form másik domainen fut, a
+  // befejezésbe a mérőkód nem lát bele.
+  if (window.nbEsemeny) window.nbEsemeny("foglalas_inditas", { fo: BOOK.fo, ido: BOOK.ido });
+
+  // Az Eveve-form rátétben nyílik — a vendég az oldalon marad. A Google-tartalék új lapra megy.
+  if (eveveUt) bookModalNyit(url); else window.open(url, "_blank", "noopener");
+}
+
+function bookModalNyit(url) {
+  document.getElementById("fmodalFrame").src = url;
+  document.getElementById("fmodalNewtab").href = url;
+  document.getElementById("fmodal").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+
+function bookModalZar() {
+  document.getElementById("fmodal").classList.remove("open");
+  document.getElementById("fmodalFrame").src = "about:blank"; // a betöltés leáll
+  document.body.style.overflow = "";
+}
+// A modal a script után áll a DOM-ban, ezért a kötés a betöltés után történik
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("fmodalClose").addEventListener("click", bookModalZar);
+  document.getElementById("fmodal").addEventListener("click", (e) => { if (e.target.id === "fmodal") bookModalZar(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && document.getElementById("fmodal").classList.contains("open")) bookModalZar(); });
+});
+
+/* — Hero videó: csak asztali nézetben, a mozgáscsökkentési beállítás tiszteletével — */
+(function () {
+  const v = document.getElementById("heroVideo");
+  if (!v) return;
+  const asztali = window.matchMedia("(min-width: 768px)").matches;
+  const mozgasOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!asztali || !mozgasOk) return; // mobilon és csökkentett mozgásnál marad a statikus háttér
+  v.src = "/file/video/hero.mp4";
+  v.addEventListener("playing", () => {
+    v.classList.add("playing");
+    document.getElementById("heroVeil").classList.add("playing");
+  });
+  v.play().catch(() => {}); // ha az autoplay tiltott, a statikus háttér marad — nem hiba
+})();
+
+/* — Görgetés-vezérelt zoom + parallax a portrékon (--p, --par) — */
+(function () {
+  const asztali = window.matchMedia("(min-width: 861px)").matches;
+  const mozgasOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!asztali || !mozgasOk) return;
+  document.body.classList.add("fx", "scrub");
+  const figurak = Array.from(document.querySelectorAll(".mission-figure"));
+  if (!figurak.length) return;
+  let fut = false;
+  function frissit() {
+    const vh = window.innerHeight;
+    for (const fig of figurak) {
+      const img = fig.querySelector("img");
+      const r = fig.getBoundingClientRect();
+      const p = Math.max(0, Math.min(1, (vh - r.top) / (vh * 0.68)));
+      fig.style.setProperty("--p", p.toFixed(3));
+      if (r.bottom > 0 && r.top < vh) {
+        const y = Math.max(-34, Math.min(34, (vh / 2 - (r.top + r.height / 2)) * 0.1));
+        img.style.setProperty("--par", y.toFixed(1) + "px");
+      }
+    }
+    fut = false;
+  }
+  window.addEventListener("scroll", () => { if (!fut) { fut = true; requestAnimationFrame(frissit); } }, { passive: true });
+  window.addEventListener("resize", frissit);
+  frissit();
+})();
+
+/* — A fejléc-logó megjelenítése, amint a hero nagy logója elhagyja a képet — */
+(function () {
+  var cel = document.querySelector(".hero-logo img");
+  if (!cel || !("IntersectionObserver" in window)) { document.body.classList.add("hero-logo-kint"); return; }
+  new IntersectionObserver(function (e) {
+    document.body.classList.toggle("hero-logo-kint", !e[0].isIntersecting);
+  }, { threshold: 0 }).observe(cel);
+})();
+
+/* Nav scroll + mobil menü + reveal */
+document.addEventListener("DOMContentLoaded", ()=>{
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  buildMenu(); buildHours(); buildBooking();
+  menuBetoltes();
+
+  document.getElementById("bookMinus").addEventListener("click", ()=>{ if (BOOK.fo>1){ BOOK.fo--; buildBooking(); } });
+  document.getElementById("bookPlus").addEventListener("click", ()=>{ if (BOOK.fo<8){ BOOK.fo++; buildBooking(); } });
+  document.getElementById("bookGo").addEventListener("click", bookGo);
+
+  const nav = document.getElementById("nav");
+  window.addEventListener("scroll", ()=> nav.classList.toggle("scrolled", window.scrollY>40));
+
+  const links = document.getElementById("navLinks"), toggle = document.getElementById("navToggle");
+  toggle.addEventListener("click", ()=> {
+    const nyitva = links.classList.toggle("open");
+    document.body.style.overflow = nyitva ? "hidden" : "";
+  });
+  links.querySelectorAll("a").forEach(a=> a.addEventListener("click", ()=> {
+    links.classList.remove("open");
+    document.body.style.overflow = "";
+  }));
+
+  document.querySelectorAll(".lang button").forEach(b=> b.addEventListener("click", ()=> setLang(b.dataset.lang)));
+
+  const io = new IntersectionObserver(es=> es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add("in"); }), {threshold:.15});
+  document.querySelectorAll(".reveal").forEach(el=> io.observe(el));
+});
+</script>
+<!-- Foglalási rátét: az Eveve-foglalóform beágyazva -->
+<div class="fmodal" id="fmodal" role="dialog" aria-modal="true" aria-label="Asztalfoglalás">
+  <div class="fmodal-panel">
+    <div class="fmodal-head">
+      <span class="fmodal-title" data-hu="Asztalfoglalás" data-en="Reservation" data-de="Reservierung">Asztalfoglalás</span>
+      <a class="fmodal-newtab" id="fmodalNewtab" href="#" target="_blank" rel="noopener" data-hu="Megnyitás új lapon" data-en="Open in new tab" data-de="In neuem Tab öffnen">Megnyitás új lapon</a>
+      <button type="button" class="fmodal-close" id="fmodalClose" aria-label="Bezárás">×</button>
+    </div>
+    <iframe id="fmodalFrame" title="Eveve asztalfoglalás"></iframe>
+  </div>
+</div>
+<!-- SÜTIKEZELÉS ÉS MÉRŐKÓDOK — a Meta Pixel és a Google-címke KIZÁRÓLAG a
+     látogató hozzájárulása után töltődik be (GDPR/ePrivacy). A döntés a
+     böngészőben tárolódik; a "nb-cookie-ujra" azonosítójú linkkel újranyitható. -->
+<script>
+(function () {
+  var KULCS = "nb-consent-v1";
+
+  /* A mérési események a hozzájárulás ELŐTT is a dataLayerbe kerülnek. Ez így
+     helyes: elutasításnál a GTM be sem töltődik, tehát adat sehova nem megy. */
+  window.nbEsemeny = function (nev, adat) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: nev }, adat || {}));
+  };
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (t) window.nbEsemeny("telefon_kattintas");
+  });
+
+  function betoltMerokodok() {
+    /* Consent Mode v2 — a GTM betöltése ELŐTT kell megadni, különben a
+       hozzájárulásfüggő címkék nem tüzelnek */
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = window.gtag || gtag;
+    gtag("consent", "default", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+
+    /* Google Tag Manager — az AW-608909420 címke és a Conversion Linker innen
+       tölt. Hardkódolt gtag.js NEM kerülhet vissza az oldalra: duplán mérne. */
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});
+    var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";
+    j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;
+    f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-5Z6X8WM8");
+
+    /* Meta Pixel */
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,"script",
+    "https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init", "1662235363917869");
+    fbq("track", "PageView");
+  }
+
+  var SZOVEG = {
+    hu: { t: "Sütiket használunk, hogy mérhessük hirdetéseink eredményességét (Meta, Google). Ezek csak a hozzájárulásoddal futnak — elutasítás esetén semmilyen mérőkód nem töltődik be.", i: "Elfogadom", n: "Elutasítom", r: "Részletek: adatkezelési tájékoztató" },
+    en: { t: "We use cookies to measure our advertising (Meta, Google). They only run with your consent — if you decline, no tracking code is loaded.", i: "Accept", n: "Decline", r: "Details: privacy notice" },
+    de: { t: "Wir verwenden Cookies zur Messung unserer Werbung (Meta, Google). Sie laufen nur mit Ihrer Einwilligung — bei Ablehnung wird kein Tracking geladen.", i: "Akzeptieren", n: "Ablehnen", r: "Details: Datenschutzhinweis" }
+  };
+
+  function bannerMutat() {
+    var ny = SZOVEG[(window.LANG && SZOVEG[window.LANG]) ? window.LANG : "hu"];
+    var stilus = document.createElement("style");
+    stilus.textContent =
+      ".nb-cookie{position:fixed;left:0;right:0;bottom:0;z-index:300;background:rgba(20,17,12,.97);border-top:1px solid rgba(201,161,92,.45);padding:18px 22px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;font-family:'Inter',sans-serif;}" +
+      ".nb-cookie p{margin:0;max-width:640px;font-size:13px;line-height:1.6;color:#d9d0bd;font-weight:300;}" +
+      ".nb-cookie .nb-gombok{display:flex;gap:12px;flex:none;}" +
+      ".nb-cookie button{font-family:'Inter',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:12px 24px;cursor:pointer;transition:all .3s;}" +
+      ".nb-cookie .nb-igen{background:#c9a15c;border:1px solid #c9a15c;color:#14110c;}" +
+      ".nb-cookie .nb-igen:hover{background:#d9b26d;}" +
+      ".nb-cookie .nb-nem{background:none;border:1px solid rgba(201,161,92,.45);color:#f2ead9;}" +
+      ".nb-cookie .nb-nem:hover{border-color:#c9a15c;color:#c9a15c;}" +
+      "@media (max-width:640px){.nb-cookie{flex-direction:column;align-items:stretch;text-align:center;}.nb-cookie .nb-gombok{justify-content:center;}}";
+    document.head.appendChild(stilus);
+    var sav = document.createElement("div");
+    sav.className = "nb-cookie";
+    sav.setAttribute("role", "dialog");
+    sav.setAttribute("aria-label", "Sütikezelés");
+    sav.innerHTML = "<p>" + ny.t + " <a href=\"/adatvedelmi.html\" style=\"color:#c9a15c\">" + ny.r + "</a></p><div class=\"nb-gombok\"><button type=\"button\" class=\"nb-nem\">" + ny.n + "</button><button type=\"button\" class=\"nb-igen\">" + ny.i + "</button></div>";
+    document.body.appendChild(sav);
+    sav.querySelector(".nb-igen").addEventListener("click", function () {
+      try { localStorage.setItem(KULCS, "igen"); } catch (e) {}
+      sav.remove();
+      betoltMerokodok();
+    });
+    sav.querySelector(".nb-nem").addEventListener("click", function () {
+      try { localStorage.setItem(KULCS, "nem"); } catch (e) {}
+      sav.remove();
+    });
+  }
+
+  /* A lábléc "Süti-beállítások" linkje újranyitja a bannert */
+  document.addEventListener("click", function (e) {
+    var ujra = e.target.closest("#nb-cookie-ujra");
+    if (!ujra) return;
+    e.preventDefault();
+    try { localStorage.removeItem(KULCS); } catch (er) {}
+    if (!document.querySelector(".nb-cookie")) bannerMutat();
+  });
+
+  var dontes = null;
+  try { dontes = localStorage.getItem(KULCS); } catch (e) {}
+  if (dontes === "igen") betoltMerokodok();
+  else if (dontes !== "nem") {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bannerMutat);
+    else bannerMutat();
+  }
+})();
+</script>
+</body>
+</html>

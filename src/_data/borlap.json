@@ -1,0 +1,440 @@
+{
+  "pdf": "/file/borlap.pdf",
+  "szekciok": [
+    {
+      "id": "pezsgo",
+      "menupont": "Pezsgők & Champagne",
+      "cim": "Pezsgők ",
+      "cim_kiemelt": "& Champagne",
+      "megjegyzes": "",
+      "ket_oszlop": false,
+      "tetelek": [
+        {
+          "nev": "Valpiana Prosecco Valdobbiadene DOCG Brut",
+          "vega": false,
+          "ar": "8.900 / 1.780 Ft",
+          "kategoria": "",
+          "leiras": "Olaszország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Bepin de Eto Prosecco Superiore Valdobbiadene DOCG Extra Brut",
+          "vega": false,
+          "ar": "14.500 Ft",
+          "kategoria": "",
+          "leiras": "Olaszország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Vicente Gandia Hoya de Cadenas Cava Brut Nature",
+          "vega": false,
+          "ar": "8.900 / 1.780 Ft",
+          "kategoria": "",
+          "leiras": "Spanyolország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Sauska Tokaj Brut Pezsgő",
+          "vega": false,
+          "ar": "12.000 / 2.400 Ft",
+          "kategoria": "",
+          "leiras": "Tokaj",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Kreinbacher Brut Classic Pezsgő",
+          "vega": false,
+          "ar": "13.500 Ft",
+          "kategoria": "",
+          "leiras": "Somló",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Lhoste Brut Champagne",
+          "vega": false,
+          "ar": "19.900 / 3.980 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Ferrari Maximum Brut Trento DOC",
+          "vega": false,
+          "ar": "26.500 / 5.300 Ft",
+          "kategoria": "",
+          "leiras": "Olaszország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Ferrari Perlé Blanc de Blancs 2018",
+          "vega": false,
+          "ar": "35.000 Ft",
+          "kategoria": "",
+          "leiras": "Olaszország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Ayala Brut Nature Champagne",
+          "vega": false,
+          "ar": "38.000 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Pol Roger Brut Reserve Champagne",
+          "vega": false,
+          "ar": "38.000 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Taittinger Brut Reserve Champagne",
+          "vega": false,
+          "ar": "39.500 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Bollinger Special Cuvée Brut Champagne",
+          "vega": false,
+          "ar": "44.500 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Ayala A/18 Blanc de Blancs Champagne",
+          "vega": false,
+          "ar": "65.000 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Laurent Perrier Blanc de Blancs Champagne",
+          "vega": false,
+          "ar": "75.000 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Dom Perignon Champagne",
+          "vega": false,
+          "ar": "150.000 Ft",
+          "kategoria": "",
+          "leiras": "Franciaország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Ferrari Maximum Brut Trento DOC Magnum",
+          "vega": false,
+          "ar": "49.900 Ft",
+          "kategoria": "",
+          "leiras": "Magnum 1,5 l · Olaszország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Asti Martini Sweet Pezsgő",
+          "vega": false,
+          "ar": "8.500 Ft",
+          "kategoria": "",
+          "leiras": "Olaszország",
+          "angol": "",
+          "feltetek": []
+        }
+      ],
+      "zaro_megjegyzes": "",
+      "alblokkok": []
+    },
+    {
+      "id": "feher",
+      "menupont": "Fehérborok",
+      "cim": "",
+      "cim_kiemelt": "Fehérborok",
+      "megjegyzes": "",
+      "ket_oszlop": false,
+      "tetelek": [
+        {
+          "nev": "Next White",
+          "vega": false,
+          "ar": "6.900 / 1.380 Ft",
+          "kategoria": "",
+          "leiras": "Badacsony",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Kúcs Irsai",
+          "vega": false,
+          "ar": "6.900 / 1.380 Ft",
+          "kategoria": "",
+          "leiras": "Bóly",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Pátzay Rajnai Rizling",
+          "vega": false,
+          "ar": "8.500 / 1.700 Ft",
+          "kategoria": "",
+          "leiras": "Badacsony",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Sauska Sárgamuskotály",
+          "vega": false,
+          "ar": "6.900 / 1.380 Ft",
+          "kategoria": "",
+          "leiras": "Tokaj",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Thummerer Chardonnay Battonagne",
+          "vega": false,
+          "ar": "7.900 / 1.580 Ft",
+          "kategoria": "",
+          "leiras": "Eger",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Sauska Furmint",
+          "vega": false,
+          "ar": "7.500 / 1.500 Ft",
+          "kategoria": "",
+          "leiras": "Tokaj",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Pannonhalmi Apátsági Sauvignon Blanc",
+          "vega": false,
+          "ar": "8.500 / 1.700 Ft",
+          "kategoria": "",
+          "leiras": "Pannonhalma",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Csordás-Fodor Juhfark Válogatás",
+          "vega": false,
+          "ar": "7.500 / 1.500 Ft",
+          "kategoria": "",
+          "leiras": "Somló",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Serpens Late Harvest 0,5 l",
+          "vega": false,
+          "ar": "6.900 / 1.380 Ft",
+          "kategoria": "",
+          "leiras": "Tokaj",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "St Andrea Örökké",
+          "vega": false,
+          "ar": "11.900 / 2.380 Ft",
+          "kategoria": "",
+          "leiras": "Eger",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Domäne Wachau Grüner Veltliner",
+          "vega": false,
+          "ar": "8.900 / 1.780 Ft",
+          "kategoria": "",
+          "leiras": "Ausztria",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Yealands Sauvignon Blanc",
+          "vega": false,
+          "ar": "8.900 / 1.780 Ft",
+          "kategoria": "",
+          "leiras": "Új-Zéland",
+          "angol": "",
+          "feltetek": []
+        }
+      ],
+      "zaro_megjegyzes": "",
+      "alblokkok": []
+    },
+    {
+      "id": "roze",
+      "menupont": "Rozé borok",
+      "cim": "Rozé ",
+      "cim_kiemelt": "borok",
+      "megjegyzes": "",
+      "ket_oszlop": false,
+      "tetelek": [
+        {
+          "nev": "Sauska Siller",
+          "vega": false,
+          "ar": "7.500 / 1.500 Ft",
+          "kategoria": "",
+          "leiras": "Villány",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Pátzay Prémium Pinot Noir Rosé",
+          "vega": false,
+          "ar": "7.500 / 1.500 Ft",
+          "kategoria": "",
+          "leiras": "Badacsony",
+          "angol": "",
+          "feltetek": []
+        }
+      ],
+      "zaro_megjegyzes": "",
+      "alblokkok": []
+    },
+    {
+      "id": "voros",
+      "menupont": "Vörösborok",
+      "cim": "",
+      "cim_kiemelt": "Vörösborok",
+      "megjegyzes": "",
+      "ket_oszlop": false,
+      "tetelek": [
+        {
+          "nev": "Kúcs Merlot",
+          "vega": false,
+          "ar": "6.900 / 1.380 Ft",
+          "kategoria": "",
+          "leiras": "Villány",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Kúcs Cabernet Franc Válogatás",
+          "vega": false,
+          "ar": "9.900 / 1.980 Ft",
+          "kategoria": "",
+          "leiras": "Villány",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Sauska Cuvée 7",
+          "vega": false,
+          "ar": "16.500 / 3.300 Ft",
+          "kategoria": "",
+          "leiras": "Villány",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Steigler Kékfrankos",
+          "vega": false,
+          "ar": "6.900 / 1.380 Ft",
+          "kategoria": "",
+          "leiras": "Sopron",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Gál Tibor Kadarka",
+          "vega": false,
+          "ar": "7.900 / 1.580 Ft",
+          "kategoria": "",
+          "leiras": "Eger",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Haraszty Pinot Noir",
+          "vega": false,
+          "ar": "8.500 / 1.700 Ft",
+          "kategoria": "",
+          "leiras": "Etyek-Buda",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Vida La Vida",
+          "vega": false,
+          "ar": "19.900 / 3.980 Ft",
+          "kategoria": "",
+          "leiras": "Szekszárd",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Infusio",
+          "vega": false,
+          "ar": "22.900 / 4.580 Ft",
+          "kategoria": "",
+          "leiras": "Pannonhalma",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "St Andrea Nagy-Eged Bikavér",
+          "vega": false,
+          "ar": "29.500 / 5.900 Ft",
+          "kategoria": "",
+          "leiras": "Eger",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Trapiche Malbec Medalla",
+          "vega": false,
+          "ar": "14.900 / 2.980 Ft",
+          "kategoria": "",
+          "leiras": "Argentína",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Montedidio Primitivo di Manduria",
+          "vega": false,
+          "ar": "15.900 / 3.180 Ft",
+          "kategoria": "",
+          "leiras": "Olaszország",
+          "angol": "",
+          "feltetek": []
+        },
+        {
+          "nev": "Francis Ford Coppola Cabernet Sauvignon",
+          "vega": false,
+          "ar": "15.900 / 3.180 Ft",
+          "kategoria": "",
+          "leiras": "California",
+          "angol": "",
+          "feltetek": []
+        }
+      ],
+      "zaro_megjegyzes": "",
+      "alblokkok": []
+    }
+  ]
+}

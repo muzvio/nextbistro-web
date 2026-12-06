@@ -1,0 +1,68 @@
+{
+  "pdf": "/file/next_reggeli_26julius.pdf",
+  "tetelek": [
+    {
+      "nev": "Next bundás kenyér",
+      "vega": false,
+      "ar": "3.290 Ft",
+      "kategoria": "",
+      "leiras": "Lágy kecskesajt, lilahagymalekvár, érlelt sonka",
+      "angol": "Next puffed bread, soft goat cheese, red onion jam, aged ham",
+      "feltetek": []
+    },
+    {
+      "nev": "Avokádó toast",
+      "vega": false,
+      "ar": "3.290 Ft",
+      "kategoria": "",
+      "leiras": "Tükörtojás, paradicsom salsa, citrusos zöldsaláta",
+      "angol": "Avocado toast, fried eggs, tomato salsa, citrusy green salad",
+      "feltetek": []
+    },
+    {
+      "nev": "Benedict tojás",
+      "vega": false,
+      "ar": "3.790 Ft",
+      "kategoria": "",
+      "leiras": "Muffin, buggyantott tojás, hollandi mártás, érlelt sonka",
+      "angol": "Eggs Benedict, English muffin, poached eggs, hollandaise sauce, aged ham",
+      "feltetek": []
+    },
+    {
+      "nev": "Magyaros rántotta 3 tojásból",
+      "vega": false,
+      "ar": "3.290 Ft",
+      "kategoria": "",
+      "leiras": "Debreceni kolbász, paprika, paradicsom, lilahagyma, kovászos kenyér",
+      "angol": "Hungarian scrambled eggs, Debrecen sausage, paprika, tomato, red onion, sourdough bread",
+      "feltetek": []
+    },
+    {
+      "nev": "Shiitake gombás pirítós",
+      "vega": false,
+      "ar": "3.290 Ft",
+      "kategoria": "",
+      "leiras": "Buggyantott tojás, római saláta, parmezán",
+      "angol": "Shiitake mushroom toast, poached eggs, romaine salad, parmesan",
+      "feltetek": []
+    },
+    {
+      "nev": "Granola",
+      "vega": false,
+      "ar": "3.590 Ft",
+      "kategoria": "",
+      "leiras": "Csepegtetett joghurt, piros bogyós gyümölcsök, juharszirup",
+      "angol": "Granola, strained yogurt, red berries, maple syrup",
+      "feltetek": []
+    },
+    {
+      "nev": "Amerikai palacsinta",
+      "vega": false,
+      "ar": "2.990 Ft",
+      "kategoria": "",
+      "leiras": "Mascarpone, sós karamell",
+      "angol": "American pancakes, mascarpone, salted caramel",
+      "feltetek": []
+    }
+  ]
+}

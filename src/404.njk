@@ -1,0 +1,89 @@
+---
+permalink: /404.html
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Az oldal nem található — Next Bistro Debrecen</title>
+<script>
+/* RÉGI CÍMEK ÁTIRÁNYÍTÁSA
+   A GitHub Pages nem tud szerveroldali átirányítást, ezért a nem létező címek
+   ide futnak be, és ez a szkript küldi tovább a látogatót a megfelelő oldalra.
+   (A korábbi Netlify-os netlify.toml szabályainak megfelelője.)
+   Új szabály: a lista végére kell felvenni [minta, cél] párként. */
+(function () {
+  var ALAP = {{ prefix | dump | safe }};                 // pl. "/" vagy "/nextbistro-web/"
+  var ut = location.pathname;
+  if (ut.indexOf(ALAP) === 0) ut = "/" + ut.slice(ALAP.length);
+  var SZABALYOK = [
+    // webmail — a régi szerveren, saját aldomainen
+    [/^\/webmail(\/.*)?$/i, function (m) { return "https://webmail.nextbistro.hu" + (m[1] || ""); }],
+    // lecserélt menü-PDF-ek → mindig az aktuális
+    [/^\/file\/next_etlap_[^\/]*\.pdf$/i, {{ etlap.pdf | dump | safe }}],
+    [/^\/file\/next_desszert_[^\/]*\.pdf$/i, {{ etlap.pdf | dump | safe }}],
+    [/^\/file\/next_szezonalis_[^\/]*\.pdf$/i, {{ szezonalis.pdf | dump | safe }}],
+    [/^\/file\/next_reggeli_[^\/]*\.pdf$/i, {{ reggeli.pdf | dump | safe }}],
+    // rövid linkek
+    [/^\/trilogia\/?$/i, "/bistro-trilogia.html"],
+    // régi WordPress-útvonalak
+    [/^\/napi-menu-ajanlat(\/.*)?$/i, "/#menu"],
+    [/^\/kapcsolat(\/.*)?$/i, "/#kapcsolat"],
+    [/^\/etlap(\/.*)?$/i, "/etlap.html"],
+    [/^\/itallap/i, "/borlap.html"],
+    [/^\/en\/menu(\/.*)?$/i, "/etlap.html"],
+    [/^\/en\/daily-lunch(\/.*)?$/i, "/#menu"],
+    [/^\/en\/contact(\/.*)?$/i, "/#kapcsolat"],
+    [/^\/en(\/.*)?$/i, "/"],
+    [/^\/wp-content\/uploads\/.*\.pdf$/i, "/etlap.html"],
+    [/^\/wp-content(\/.*)?$/i, "/"],
+    [/^\/wp-admin(\/.*)?$/i, "/"],
+    [/^\/ajandekutalvany(\/.*)?$/i, "/ajandekutalvany.html"],
+    [/^\/utalvany/i, "/ajandekutalvany.html"]
+  ];
+  for (var i = 0; i < SZABALYOK.length; i++) {
+    var m = ut.match(SZABALYOK[i][0]);
+    if (!m) continue;
+    var cel = typeof SZABALYOK[i][1] === "function" ? SZABALYOK[i][1](m) : SZABALYOK[i][1];
+    if (cel.charAt(0) === "/" && cel.indexOf(ALAP) !== 0) cel = ALAP + cel.slice(1);
+    location.replace(cel);
+    return;
+  }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Marcellus&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #14110c; --gold: #c9a15c; --gold-soft: #d9bd88; --cream: #efe6d4; --cream-dim: #b7ab95; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--cream); font-weight: 300; line-height: 1.6;
+         min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 40px 24px; }
+  .brand { font-family: 'Marcellus', serif; letter-spacing: 4px; font-size: 15px; color: var(--gold-soft); margin-bottom: 34px; }
+  h1 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px; line-height: 1.15; margin-bottom: 14px; }
+  h1 em { color: var(--gold); }
+  p { color: var(--cream-dim); max-width: 440px; margin: 0 auto 30px; }
+  a.btn { display: inline-block; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--bg);
+          background: var(--gold); padding: 13px 26px; text-decoration: none; }
+  nav { margin-top: 26px; font-size: 13px; }
+  nav a { color: var(--cream-dim); margin: 0 9px; text-decoration: none; border-bottom: 1px solid rgba(201,161,92,.35); }
+</style>
+</head>
+<body>
+  <main>
+    <div class="brand">NEXT BISTRO</div>
+    <h1>Ez az oldal <em>nem található</em></h1>
+    <p>Lehet, hogy elköltözött vagy megszűnt. Az étlapot, a foglalást és minden mást a főoldalon találod.</p>
+    <a class="btn" href="/">Főoldal</a>
+    <nav>
+      <a href="/etlap.html">Étlap</a>
+      <a href="/szezonalis.html">Szezonális</a>
+      <a href="/borlap.html">Borlap</a>
+      <a href="/reggeli.html">Reggeli</a>
+    </nav>
+  </main>
+</body>
+</html>

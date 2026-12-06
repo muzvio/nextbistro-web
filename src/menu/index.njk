@@ -1,0 +1,171 @@
+{% from "menu.njk" import tetel, tetelek, szekcio, tocLinkek, fej %}<!DOCTYPE html>
+<html lang="hu">
+<head>{{ fej(teszt) }}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Étlap képekben — Next Bistro Debrecen</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg: #14110c; --gold: #c9a15c; --cream: #f2ead9; --gold-line: rgba(201,161,92,.35); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--cream); font-family: Georgia, serif; min-height: 100dvh; display: flex; flex-direction: column; }
+  header { text-align: center; padding: 14px 16px 10px; }
+  header .brand { font-size: 15px; letter-spacing: 4px; color: var(--gold); }
+  header .szamlalo { font-size: 12px; letter-spacing: 2px; color: rgba(242,234,217,.55); margin-top: 4px; }
+  .szinpad { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; padding: 0 8px; overflow: hidden; }
+  .szinpad img { max-width: 100%; max-height: calc(100dvh - 120px); border: 1px solid var(--gold-line); user-select: none; -webkit-user-drag: none; }
+  .nyil { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(20,17,12,.75); color: var(--gold); border: 1px solid var(--gold-line); width: 46px; height: 46px; border-radius: 50%; font-size: 20px; cursor: pointer; z-index: 2; }
+  .nyil:hover { background: var(--gold); color: var(--bg); }
+  #elozo { left: 12px; } #kovetkezo { right: 12px; }
+  footer { text-align: center; padding: 10px 16px 16px; }
+  footer a { color: rgba(242,234,217,.6); font-size: 12px; letter-spacing: 1.5px; text-decoration: none; border-bottom: 1px solid var(--gold-line); padding-bottom: 2px; }
+  footer a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">· NEXT BISTRO ·</div>
+  <div class="szamlalo"><span id="aktualis">1</span> / <span id="osszes"></span></div>
+</header>
+<div class="szinpad">
+  <button class="nyil" id="elozo" aria-label="Előző oldal">‹</button>
+  <img id="lap" src="/file/menukep-01.jpg" alt="Grillezett kacsamáj, cékla — étlap, 1. oldal">
+  <button class="nyil" id="kovetkezo" aria-label="Következő oldal">›</button>
+</div>
+<footer><a href="/etlap.html">Böngészhető étlap megnyitása →</a></footer>
+<script>
+(function () {
+  // Az étlap képei sorrendben (2026. október, 31 oldal; minden fogás egyszer szerepel). Új fotók érkezésekor
+  // az adminban (Menüfotók) lehet szerkeszteni. A megnevezés a kép alt szövege.
+  var KEPEK = [
+    {% for f in menufotok.fotok %}[{{ f.kep | dump | safe }}, {{ f.nev | dump | safe }}]{% if not loop.last %},
+    {% endif %}{% endfor %}
+  ];
+  var i = 0;
+  var kep = document.getElementById("lap"), szam = document.getElementById("aktualis");
+  document.getElementById("osszes").textContent = KEPEK.length;
+  function mutat(uj) {
+    i = (uj + KEPEK.length) % KEPEK.length;
+    kep.src = KEPEK[i][0];
+    kep.alt = KEPEK[i][1] + " — étlap, " + (i + 1) + ". oldal";
+    szam.textContent = i + 1;
+    if (KEPEK[i + 1]) new Image().src = KEPEK[i + 1][0]; // következő előtöltése
+  }
+  document.getElementById("elozo").addEventListener("click", function () { mutat(i - 1); });
+  document.getElementById("kovetkezo").addEventListener("click", function () { mutat(i + 1); });
+  addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") mutat(i - 1);
+    if (e.key === "ArrowRight") mutat(i + 1);
+  });
+  var kezdoX = null;
+  document.querySelector(".szinpad").addEventListener("touchstart", function (e) { kezdoX = e.touches[0].clientX; }, { passive: true });
+  document.querySelector(".szinpad").addEventListener("touchend", function (e) {
+    if (kezdoX === null) return;
+    var dx = e.changedTouches[0].clientX - kezdoX;
+    if (Math.abs(dx) > 45) mutat(dx < 0 ? i + 1 : i - 1);
+    kezdoX = null;
+  }, { passive: true });
+  new Image().src = KEPEK[1][0];
+})();
+</script>
+<!-- SÜTIKEZELÉS ÉS MÉRŐKÓDOK — a Meta Pixel és a Google-címke KIZÁRÓLAG a
+     látogató hozzájárulása után töltődik be (GDPR/ePrivacy). A döntés a
+     böngészőben tárolódik; a "nb-cookie-ujra" azonosítójú linkkel újranyitható. -->
+<script>
+(function () {
+  var KULCS = "nb-consent-v1";
+
+  /* A mérési események a hozzájárulás ELŐTT is a dataLayerbe kerülnek. Ez így
+     helyes: elutasításnál a GTM be sem töltődik, tehát adat sehova nem megy. */
+  window.nbEsemeny = function (nev, adat) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: nev }, adat || {}));
+  };
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (t) window.nbEsemeny("telefon_kattintas");
+  });
+
+  function betoltMerokodok() {
+    /* Google-címke (gtag.js) + Consent Mode v2 */
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = window.gtag || gtag;
+    gtag("consent", "default", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+    gtag("js", new Date());
+    gtag("config", "AW-608909420");
+    var g = document.createElement("script");
+    g.async = true;
+    g.src = "https://www.googletagmanager.com/gtag/js?id=AW-608909420";
+    document.head.appendChild(g);
+
+    /* Meta Pixel */
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,"script",
+    "https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init", "1662235363917869");
+    fbq("track", "PageView");
+  }
+
+  var SZOVEG = {
+    hu: { t: "Sütiket használunk, hogy mérhessük hirdetéseink eredményességét (Meta, Google). Ezek csak a hozzájárulásoddal futnak — elutasítás esetén semmilyen mérőkód nem töltődik be.", i: "Elfogadom", n: "Elutasítom", r: "Részletek: adatkezelési tájékoztató" },
+    en: { t: "We use cookies to measure our advertising (Meta, Google). They only run with your consent — if you decline, no tracking code is loaded.", i: "Accept", n: "Decline", r: "Details: privacy notice" },
+    de: { t: "Wir verwenden Cookies zur Messung unserer Werbung (Meta, Google). Sie laufen nur mit Ihrer Einwilligung — bei Ablehnung wird kein Tracking geladen.", i: "Akzeptieren", n: "Ablehnen", r: "Details: Datenschutzhinweis" }
+  };
+
+  function bannerMutat() {
+    var ny = SZOVEG[(window.LANG && SZOVEG[window.LANG]) ? window.LANG : "hu"];
+    var stilus = document.createElement("style");
+    stilus.textContent =
+      ".nb-cookie{position:fixed;left:0;right:0;bottom:0;z-index:300;background:rgba(20,17,12,.97);border-top:1px solid rgba(201,161,92,.45);padding:18px 22px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;font-family:'Inter',sans-serif;}" +
+      ".nb-cookie p{margin:0;max-width:640px;font-size:13px;line-height:1.6;color:#d9d0bd;font-weight:300;}" +
+      ".nb-cookie .nb-gombok{display:flex;gap:12px;flex:none;}" +
+      ".nb-cookie button{font-family:'Inter',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:12px 24px;cursor:pointer;transition:all .3s;}" +
+      ".nb-cookie .nb-igen{background:#c9a15c;border:1px solid #c9a15c;color:#14110c;}" +
+      ".nb-cookie .nb-igen:hover{background:#d9b26d;}" +
+      ".nb-cookie .nb-nem{background:none;border:1px solid rgba(201,161,92,.45);color:#f2ead9;}" +
+      ".nb-cookie .nb-nem:hover{border-color:#c9a15c;color:#c9a15c;}" +
+      "@media (max-width:640px){.nb-cookie{flex-direction:column;align-items:stretch;text-align:center;}.nb-cookie .nb-gombok{justify-content:center;}}";
+    document.head.appendChild(stilus);
+    var sav = document.createElement("div");
+    sav.className = "nb-cookie";
+    sav.setAttribute("role", "dialog");
+    sav.setAttribute("aria-label", "Sütikezelés");
+    sav.innerHTML = "<p>" + ny.t + " <a href=\"/adatvedelmi.html\" style=\"color:#c9a15c\">" + ny.r + "</a></p><div class=\"nb-gombok\"><button type=\"button\" class=\"nb-nem\">" + ny.n + "</button><button type=\"button\" class=\"nb-igen\">" + ny.i + "</button></div>";
+    document.body.appendChild(sav);
+    sav.querySelector(".nb-igen").addEventListener("click", function () {
+      try { localStorage.setItem(KULCS, "igen"); } catch (e) {}
+      sav.remove();
+      betoltMerokodok();
+    });
+    sav.querySelector(".nb-nem").addEventListener("click", function () {
+      try { localStorage.setItem(KULCS, "nem"); } catch (e) {}
+      sav.remove();
+    });
+  }
+
+  /* A lábléc "Süti-beállítások" linkje újranyitja a bannert */
+  document.addEventListener("click", function (e) {
+    var ujra = e.target.closest("#nb-cookie-ujra");
+    if (!ujra) return;
+    e.preventDefault();
+    try { localStorage.removeItem(KULCS); } catch (er) {}
+    if (!document.querySelector(".nb-cookie")) bannerMutat();
+  });
+
+  var dontes = null;
+  try { dontes = localStorage.getItem(KULCS); } catch (e) {}
+  if (dontes === "igen") betoltMerokodok();
+  else if (dontes !== "nem") {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bannerMutat);
+    else bannerMutat();
+  }
+})();
+</script>
+</body>
+</html>

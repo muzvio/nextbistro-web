@@ -1,0 +1,46 @@
+{
+  "napok": [
+    {
+      "nap": "Hétfő",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "22:00"
+    },
+    {
+      "nap": "Kedd",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "22:00"
+    },
+    {
+      "nap": "Szerda",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "22:00"
+    },
+    {
+      "nap": "Csütörtök",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "22:00"
+    },
+    {
+      "nap": "Péntek",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "24:00"
+    },
+    {
+      "nap": "Szombat",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "24:00"
+    },
+    {
+      "nap": "Vasárnap",
+      "nyitva": true,
+      "nyit": "08:30",
+      "zar": "22:00"
+    }
+  ]
+}

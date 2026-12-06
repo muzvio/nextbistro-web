@@ -1,0 +1,81 @@
+{
+  "pdf": "/file/next_szezonalis_26november.pdf",
+  "tetelek": [
+    {
+      "nev": "Grillezett kacsamáj, cékla",
+      "vega": false,
+      "ar": "4.690 Ft",
+      "kategoria": "Előétel",
+      "leiras": "Áfonyás lilahagymalekvár, mogyoró, pirított kalács",
+      "angol": "Grilled duck liver, beetroot, blueberry and red onion jam, hazelnuts, toasted brioche",
+      "feltetek": []
+    },
+    {
+      "nev": "Sütőtökkrémleves",
+      "vega": true,
+      "ar": "3.290 Ft",
+      "kategoria": "",
+      "leiras": "Kókusztej, zöldalma, chili",
+      "angol": "Pumpkin cream soup, coconut milk, green apple, chili",
+      "feltetek": [
+        {
+          "nev": "Garnéla",
+          "ar": "1.490 Ft",
+          "angol": "Garlic shrimps"
+        }
+      ]
+    },
+    {
+      "nev": "Pankó morzsában sült sügérfilé",
+      "vega": false,
+      "ar": "6.990 Ft",
+      "kategoria": "",
+      "leiras": "Langyos burgonyasaláta, bébi pak choi, kalamansi citromkrém",
+      "angol": "Panko-crusted sea bass fillet, warm potato salad, baby pak choi, calamansi lemon curd",
+      "feltetek": []
+    },
+    {
+      "nev": "Mázas sült édesburgonya",
+      "vega": true,
+      "ar": "4.290 Ft",
+      "kategoria": "",
+      "leiras": "Fűszeres beluga lencseragu, pirított dió, zöldfűszersaláta",
+      "angol": "Glazed roasted sweet potato, spiced beluga lentil ragout, toasted walnuts, fresh herb salad",
+      "feltetek": [
+        {
+          "nev": "Grillezett garnéla (4 db)",
+          "ar": "3.190 Ft",
+          "angol": "Grilled shrimp (4 pcs)"
+        },
+        {
+          "nev": "Grillezett kecskesajt",
+          "ar": "2.690 Ft",
+          "angol": "Grilled goat cheese"
+        },
+        {
+          "nev": "Grillezett csirkemell",
+          "ar": "1.990 Ft",
+          "angol": "Grilled chicken breast"
+        }
+      ]
+    },
+    {
+      "nev": "Borjúszűz vargányával",
+      "vega": false,
+      "ar": "11.990 Ft",
+      "kategoria": "",
+      "leiras": "Sült zeller, vadbrokkoli, cheddar sajt",
+      "angol": "Veal tenderloin with porcini, roasted celeriac, broccoli, cheddar cheese",
+      "feltetek": []
+    },
+    {
+      "nev": "Vaddisznó bolognai",
+      "vega": false,
+      "ar": "6.990 Ft",
+      "kategoria": "",
+      "leiras": "Rigatoni, érlelt sajt, rukkola",
+      "angol": "Wild boar bolognese, rigatoni, aged cheese, rocket",
+      "feltetek": []
+    }
+  ]
+}

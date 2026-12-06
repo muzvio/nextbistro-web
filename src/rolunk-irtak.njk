@@ -1,0 +1,429 @@
+{% from "menu.njk" import tetel, tetelek, szekcio, tocLinkek, fej %}<!DOCTYPE html>
+<html lang="hu">
+<head>{{ fej(teszt) }}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rólunk írták — sajtómegjelenések | Next Bistro Debrecen</title>
+<meta name="description" content="Gasztromagazinok, blogok és újságok a Next Bistróról: kritikák, interjú Albert Istvánnal, cikkek a debreceni steak- és yakiniku-élményről. Olvasd el eredetiben.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rólunk írták — Next Bistro Debrecen">
+<meta property="og:description" content="Kritikák, interjúk és cikkek a Next Bistróról, Debrecen Nagyerdei bisztrójáról.">
+<meta property="og:url" content="https://www.nextbistro.hu/rolunk-irtak.html">
+<meta property="og:image" content="https://www.nextbistro.hu/file/belso.jpg">
+<meta property="og:site_name" content="Next Bistro">
+<meta property="og:locale" content="hu_HU">
+<link rel="canonical" href="https://www.nextbistro.hu/rolunk-irtak.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Marcellus&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- STRUKTURÁLT ADAT — a cikkek listája a Google és az AI-keresők számára.
+     Új megjelenésnél: egy elem ide is, és lent a HTML-be is kerüljön. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Restaurant",
+      "@id": "https://www.nextbistro.hu/#restaurant",
+      "name": "Next Bistro",
+      "url": "https://www.nextbistro.hu/"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.nextbistro.hu/rolunk-irtak.html#oldal",
+      "url": "https://www.nextbistro.hu/rolunk-irtak.html",
+      "name": "Rólunk írták — sajtómegjelenések",
+      "inLanguage": "hu",
+      "about": { "@id": "https://www.nextbistro.hu/#restaurant" },
+      "isPartOf": { "@type": "WebSite", "name": "Next Bistro", "url": "https://www.nextbistro.hu/" },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Főoldal", "item": "https://www.nextbistro.hu/" },
+          { "@type": "ListItem", "position": 2, "name": "Rólunk írták", "item": "https://www.nextbistro.hu/rolunk-irtak.html" }
+        ]
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "Sajtómegjelenések a Next Bistróról",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "Article", "headline": "Albert István: a vendéglátás nem hobbi, ebből meg is kell élni", "url": "https://haszon.hu/piacok/albert-istvan-a-vendeglatas-nem-hobbi-ebbol-meg-is-kell-elni/", "publisher": { "@type": "Organization", "name": "Haszon" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "Article", "headline": "Teszteltük a híres Next éttermet Debrecenben", "url": "https://gasztroutazas.info/2026/10/06/teszteltuk-a-hires-next-ettermet-debrecenben", "datePublished": "2026-10-06", "publisher": { "@type": "Organization", "name": "Gasztroutazás" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "Article", "headline": "Discovering Debrecen hospitality", "url": "https://dailynewshungary.com/discovering-debrecen-hospitality/", "inLanguage": "en", "publisher": { "@type": "Organization", "name": "Daily News Hungary" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "Article", "headline": "A márványozottság esztétikája – a steak több, mint bélszín", "url": "https://hypeandhyper.com/a-marvanyozottsag-esztetikaja-a-steak-tobb-mint-belszin/", "publisher": { "@type": "Organization", "name": "Hype&Hyper" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "Article", "headline": "Angus, wagyu, steak és magyar fogások", "url": "https://www.gourmetriporter.hu/terulj-terulj/1866-angus-wagyu-steak-magyar-fogasok", "publisher": { "@type": "Organization", "name": "Gourmet Riporter" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "Article", "headline": "Next Bistro, Debrecen – steakélmény", "url": "https://www.gastrotherapy.hu/next-bistro-debrecen-steak-elmeny/", "publisher": { "@type": "Organization", "name": "Gastrotherapy" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "Article", "headline": "Next Bistro, Debrecen", "url": "https://hamuesgyemant.hu/gasztronomia/debrecen-next-bistro/", "publisher": { "@type": "Organization", "name": "Hamu és Gyémánt" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "Article", "headline": "Next Bistro – étterem Debrecenben", "url": "https://hamuesgyemant.hu/gasztronomia/next-bistro-debrecen-etterem/", "publisher": { "@type": "Organization", "name": "Hamu és Gyémánt" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "Article", "headline": "Debrecen: őszi city break", "url": "https://drive.hu/belfold/debrecen-oszi-city-break/", "publisher": { "@type": "Organization", "name": "Drive.hu" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 10, "item": { "@type": "BlogPosting", "headline": "A Next Bisztró megnyitása óta…", "url": "https://dorozsmaiendre.blogspot.com/2026/11/a-next-bisztro-megnyitasa-ota-debreceni.html", "datePublished": "2026-11", "author": { "@type": "Person", "name": "Dorozsmai Endre" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } },
+          { "@type": "ListItem", "position": 11, "item": { "@type": "Article", "headline": "Új steakélmény a debreceni NEXT Bistróban", "url": "https://gastro.hu/magazin/debrecen/uj-steakelmeny-a-debreceni-next-bistroban", "datePublished": "2026-09-08", "publisher": { "@type": "Organization", "name": "Gastro.hu" }, "about": { "@id": "https://www.nextbistro.hu/#restaurant" } } }
+        ]
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #14110c;
+    --bg-2: #1b1710;
+    --panel: #211c14;
+    --gold: #c9a15c;
+    --gold-soft: #d8b878;
+    --gold-line: rgba(201,161,92,0.28);
+    --cream: #f2ead9;
+    --cream-dim: #b8ad97;
+    --ink: #14110c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--cream); font-weight: 300; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--gold); text-decoration: none; }
+
+  .topbar { position: sticky; top: 0; z-index: 10; background: rgba(20,17,12,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--gold-line); }
+  .topbar-in { max-width: 980px; margin: 0 auto; padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .back { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--cream-dim); transition: color .25s; }
+  .back:hover { color: var(--gold); }
+  .brand { font-family: 'Marcellus', serif; letter-spacing: 4px; font-size: 15px; color: var(--gold-soft); }
+  .top-cta { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); padding: 8px 14px; border-radius: 2px; transition: all .3s; }
+  .top-cta:hover { background: var(--gold); color: var(--ink); }
+  @media (max-width: 560px) { .brand { display: none; } }
+
+  .wrap { max-width: 980px; margin: 0 auto; padding: 70px 22px 40px; }
+  .page-head { text-align: center; margin-bottom: 10px; }
+  .eyebrow { font-size: 11px; letter-spacing: 3.5px; text-transform: uppercase; color: var(--gold); }
+  h1 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(40px, 6.5vw, 60px); margin-top: 14px; line-height: 1.08; }
+  h1 em { font-style: italic; color: var(--gold-soft); }
+  .lead { color: var(--cream-dim); max-width: 580px; margin: 20px auto 0; text-align: center; font-size: 15.5px; }
+
+  section { padding-top: 70px; }
+  .sec-head { text-align: center; }
+  h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(28px, 4vw, 36px); }
+  h2 em { font-style: italic; color: var(--gold-soft); }
+  .sec-note { color: var(--cream-dim); font-size: 14px; margin: 10px auto 0; max-width: 560px; }
+  .rule { width: 54px; height: 1px; background: var(--gold); opacity: .55; margin: 22px auto 36px; }
+
+  /* Kiemelt interjú */
+  .feature { display: block; background: var(--panel); border: 1px solid var(--gold-line); border-radius: 3px; padding: 40px 44px; text-align: center; transition: border-color .3s, transform .3s; color: inherit; }
+  .feature:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .feature .src { font-family: 'Marcellus', serif; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); }
+  .feature h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(26px, 3.6vw, 34px); line-height: 1.2; margin: 14px auto 0; max-width: 680px; color: var(--cream); }
+  .feature p { color: var(--cream-dim); font-size: 14.5px; max-width: 560px; margin: 16px auto 0; }
+  .feature .more { display: inline-block; margin-top: 22px; }
+
+  /* Cikk-kártyák */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .feature { padding: 32px 24px; } }
+  .card { display: flex; flex-direction: column; background: var(--bg-2); border: 1px solid var(--gold-line); border-radius: 3px; padding: 28px 28px 24px; transition: border-color .3s, transform .3s; color: inherit; }
+  .card:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .src { font-family: 'Marcellus', serif; font-size: 12.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+  .date { font-size: 11.5px; letter-spacing: 1px; color: var(--cream-dim); white-space: nowrap; }
+  .card h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 24px; line-height: 1.22; margin-top: 12px; color: var(--cream); }
+  .card p { color: var(--cream-dim); font-size: 14px; margin-top: 10px; flex: 1; }
+  .more { margin-top: 18px; font-size: 11.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+  .more::after { content: " →"; }
+  .lang-tag { display: inline-block; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold-line); border-radius: 2px; padding: 1px 6px; margin-left: 8px; transform: translateY(-3px); font-family: 'Inter', sans-serif; }
+
+  /* Az átvett anyag megjelenései */
+  .wave { background: var(--panel); border: 1px solid var(--gold-line); border-radius: 3px; padding: 36px 40px; }
+  .wave h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 28px; text-align: center; }
+  .wave > p { color: var(--cream-dim); font-size: 14px; text-align: center; max-width: 560px; margin: 10px auto 0; }
+  .outlets { list-style: none; margin-top: 26px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 34px; }
+  @media (max-width: 640px) { .outlets { grid-template-columns: 1fr; } .wave { padding: 30px 22px; } }
+  .outlets li { border-bottom: 1px solid rgba(201,161,92,.14); }
+  .outlets a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 13px 2px; color: var(--cream); transition: color .25s; }
+  .outlets a:hover { color: var(--gold); }
+  .outlets .t { font-family: 'Marcellus', serif; font-size: 14.5px; letter-spacing: .6px; }
+  .outlets .t small { display: block; font-family: 'Inter', sans-serif; font-size: 12px; letter-spacing: 0; color: var(--cream-dim); margin-top: 2px; }
+  .outlets .d { font-size: 11.5px; color: var(--cream-dim); white-space: nowrap; }
+
+  /* Nyomtatott megjelenések */
+  .print { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  @media (max-width: 640px) { .print { grid-template-columns: 1fr; } }
+  .print-item { border: 1px solid var(--gold-line); border-radius: 3px; padding: 24px 26px; text-align: center; }
+  .print-item .src { display: block; }
+  .print-item p { color: var(--cream-dim); font-size: 13.5px; margin-top: 6px; }
+
+  /* Záró CTA */
+  .closing { text-align: center; padding: 90px 0 30px; }
+  .closing h2 { font-size: clamp(30px, 4.6vw, 44px); }
+  .closing p { color: var(--cream-dim); max-width: 480px; margin: 16px auto 30px; }
+  .btn-gold { display: inline-block; background: var(--gold); color: var(--ink); padding: 15px 30px; border-radius: 2px; font-size: 13px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 500; border: 1px solid var(--gold); transition: all .3s; }
+  .btn-gold:hover { background: var(--gold-soft); border-color: var(--gold-soft); transform: translateY(-2px); }
+  .press-contact { margin-top: 26px; font-size: 13px; color: var(--cream-dim); }
+  .press-contact a { border-bottom: 1px solid var(--gold-line); }
+
+  footer { border-top: 1px solid var(--gold-line); margin-top: 60px; padding: 28px 22px 34px; text-align: center; font-size: 12px; color: var(--cream-dim); letter-spacing: .5px; line-height: 1.9; }
+  footer a { color: var(--cream-dim); }
+  footer a:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a class="back" href="index.html">← Vissza a főoldalra</a>
+    <div class="brand">NEXT BISTRO</div>
+    <a class="top-cta" href="index.html#foglalas">Asztalfoglalás</a>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <header class="page-head">
+    <span class="eyebrow">Sajtó</span>
+    <h1>Rólunk <em>írták</em></h1>
+    <p class="lead">Gasztroújságírók, magazinok és bloggerek ültek le az asztalainkhoz, és megírták, mit tapasztaltak. Az írások a szerzők saját benyomásai — itt összegyűjtöttük őket, hogy eredetiben olvashasd el.</p>
+  </header>
+
+  <!-- ===== INTERJÚ ===== -->
+  <section aria-labelledby="interju">
+    <div class="sec-head">
+      <h2 id="interju">Interjú a <em>tulajdonossal</em></h2>
+      <div class="rule"></div>
+    </div>
+    <a class="feature" href="https://haszon.hu/piacok/albert-istvan-a-vendeglatas-nem-hobbi-ebbol-meg-is-kell-elni/" target="_blank" rel="noopener">
+      <span class="src">Haszon</span>
+      <h3>Albert István: a vendéglátás nem hobbi, ebből meg is kell élni</h3>
+      <p>Interjú a Next Bistro tulajdonosával arról, mit jelent ma egy minőségi étterem működtetése Debrecenben.</p>
+      <span class="more">Elolvasom a haszon.hu-n</span>
+    </a>
+  </section>
+
+  <!-- ===== KRITIKÁK, CIKKEK =====
+       Új cikk: másold le egy <a class="card"> blokkot, és írd át a forrást, dátumot, címet, leírást, linket.
+       A legfrissebb kerüljön előre. -->
+  <section aria-labelledby="cikkek">
+    <div class="sec-head">
+      <h2 id="cikkek">Kritikák és <em>cikkek</em></h2>
+      <p class="sec-note">Tesztek, gasztrokalandok és szakmai írások a konyhánkról, a steakekről és a vendéglátásunkról.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="grid">
+
+      <a class="card" href="https://dorozsmaiendre.blogspot.com/2026/11/a-next-bisztro-megnyitasa-ota-debreceni.html" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Dorozsmai Endre blogja</span><time class="date" datetime="2026-11">2026. november</time></div>
+        <h3>A Next Bisztró megnyitása óta…</h3>
+        <p>Gasztroblogger-beszámoló a debreceni Next Bistróról.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://gasztroutazas.info/2026/10/06/teszteltuk-a-hires-next-ettermet-debrecenben" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Gasztroutazás</span><time class="date" datetime="2026-10-06">2026. október 6.</time></div>
+        <h3>Teszteltük a híres Next éttermet Debrecenben</h3>
+        <p>Étteremteszt a Nextben. Megjelent a Gasztroteszt és a Turizmusteszt oldalán is.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://dailynewshungary.com/discovering-debrecen-hospitality/" target="_blank" rel="noopener" hreflang="en">
+        <div class="card-top"><span class="src">Daily News Hungary<span class="lang-tag">EN</span></span></div>
+        <h3>Discovering Debrecen hospitality</h3>
+        <p>Angol nyelvű beszámoló: egy gulyásajánlás, kétnyelvű beszélgetések és Albert István „fine bistro” szemlélete — személyes bevezetés a városba, a steakválasztással és a yakinikuval együtt.</p>
+        <span class="more">Read the article</span>
+      </a>
+
+      <a class="card" href="https://hypeandhyper.com/a-marvanyozottsag-esztetikaja-a-steak-tobb-mint-belszin/" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Hype&amp;Hyper</span></div>
+        <h3>A márványozottság esztétikája – a steak több, mint bélszín</h3>
+        <p>Írás a márványozott húsok világáról és a steakről mint élményről.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://www.gourmetriporter.hu/terulj-terulj/1866-angus-wagyu-steak-magyar-fogasok" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Gourmet Riporter</span></div>
+        <h3>Angus, wagyu, steak és magyar fogások</h3>
+        <p>A Terülj, terülj rovat a steakekről és az újragondolt magyar fogásokról.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://www.gastrotherapy.hu/next-bistro-debrecen-steak-elmeny/" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Gastrotherapy</span></div>
+        <h3>Next Bistro, Debrecen – steakélmény</h3>
+        <p>Beszámoló a Next steakélményéről.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://hamuesgyemant.hu/gasztronomia/next-bistro-debrecen-etterem/" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Hamu és Gyémánt</span></div>
+        <h3>Next Bistro – étterem Debrecenben</h3>
+        <p>A Hamu és Gyémánt gasztrorovatának írása a Next Bistróról.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://hamuesgyemant.hu/gasztronomia/debrecen-next-bistro/" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Hamu és Gyémánt</span></div>
+        <h3>Next Bistro, Debrecen</h3>
+        <p>A magazin bemutatója a Nagyerdő melletti bisztróról.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+      <a class="card" href="https://drive.hu/belfold/debrecen-oszi-city-break/" target="_blank" rel="noopener">
+        <div class="card-top"><span class="src">Drive.hu</span></div>
+        <h3>Debrecen: őszi city break</h3>
+        <p>Városlátogató ajánló egy őszi debreceni hétvégéhez — a Next is az állomások között.</p>
+        <span class="more">Elolvasom</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== AZ ÚJ STEAKÉLMÉNY — ugyanaz a hír több lapban ===== -->
+  <section aria-labelledby="steakelmeny">
+    <div class="wave">
+      <span class="eyebrow" style="display:block;text-align:center">2026. szeptember</span>
+      <h3 id="steakelmeny" style="margin-top:12px">Új steakélmény a debreceni Next Bistróban</h3>
+      <p>Te választod ki a húst, és akár magad is sütheted az asztalodon — a steakválasztás és a yakiniku érkezéséről ezek a lapok adtak hírt.</p>
+      <ul class="outlets">
+        <li><a href="https://gastro.hu/magazin/debrecen/uj-steakelmeny-a-debreceni-next-bistroban" target="_blank" rel="noopener"><span class="t">Gastro.hu</span><span class="d">szept. 8.</span></a></li>
+        <li><a href="https://gasztroutazas.info/2026/09/08/uj-steakelmeny-a-debreceni-next-bistroban" target="_blank" rel="noopener"><span class="t">Gasztroutazás</span><span class="d">szept. 8.</span></a></li>
+        <li><a href="https://gasztroteszt.hu/index.php/2026/09/08/uj-steakelmeny-a-debreceni-next-bistroban" target="_blank" rel="noopener"><span class="t">Gasztroteszt</span><span class="d">szept. 8.</span></a></li>
+        <li><a href="https://turizmusteszt.hu/index.php/2026/09/08/uj-steakelmeny-a-debreceni-next-bistroban" target="_blank" rel="noopener"><span class="t">Turizmusteszt</span><span class="d">szept. 8.</span></a></li>
+        <li><a href="https://ketcicakonyhaja.blog.hu/2026/09/14/uj_steakelmeny_a_debreceni_next_bistroban" target="_blank" rel="noopener"><span class="t">Két cica konyhája</span><span class="d">szept. 14.</span></a></li>
+        <li><a href="https://www.startlap.hu/recept/te-valasztod-a-steaket-te-is-sutheted-uj-elmeny-a-debreceni-next-bistroban/" target="_blank" rel="noopener"><span class="t">Startlap<small>Te választod a steaket, te is sütheted</small></span></a></li>
+        <li><a href="https://www.becool.hu/amikor-a-vendeg-is-resze-lesz-a-vacsoranak-uj-steakelmeny-a-debreceni-next-bistroban/" target="_blank" rel="noopener"><span class="t">BeCool<small>Amikor a vendég is része lesz a vacsorának</small></span></a></li>
+        <li><a href="https://gsztujsag.com/gasztronomia/gasztro/amikor-a-vendeg-is-resze-lesz-a-vacsoranak-uj-steakelmeny-debrecenben" target="_blank" rel="noopener"><span class="t">Gasztroújság<small>Amikor a vendég is része lesz a vacsorának</small></span></a></li>
+        <li><a href="https://citizine.hu/uj-steakelmeny-a-debreceni-next-bistroban/" target="_blank" rel="noopener"><span class="t">Citizine</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== NYOMTATÁSBAN =====
+       Csak a megjelenés UTÁN kapcsold be (vedd ki a megjegyzésből), és írd be a lapszámot. -->
+  <!--
+  <section aria-labelledby="print">
+    <div class="sec-head">
+      <h2 id="print">Nyomtatásban</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="print">
+      <div class="print-item"><span class="src">InStyle Men</span><p>2026/27 téli szám</p></div>
+      <div class="print-item"><span class="src">Demokrata</span><p>hetilap, 2026/XX. szám</p></div>
+    </div>
+  </section>
+  -->
+
+  <section class="closing" aria-labelledby="zaro">
+    <span class="eyebrow">A legjobb vélemény a sajátod</span>
+    <h2 id="zaro" style="margin-top:14px">Kóstold meg <em>te is</em></h2>
+    <p>Olvasni jó, de a parázs illatát egyik cikk sem adja vissza. Gyere el, és nézd meg magad.</p>
+    <a class="btn-gold" href="index.html#foglalas">Asztalfoglalás</a>
+    <p class="press-contact">Sajtómegkeresés: <a href="mailto:nextbistrodebrecen@gmail.com">nextbistrodebrecen@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  Next Bistro · 4032 Debrecen, Bólyai utca 2. · <a href="tel:+36203491130">+36 20 349 1130</a><br>
+  © <span id="yr">2026</span> Next Bistro · <a href="#" id="nb-cookie-ujra">Süti-beállítások</a> · <a href="adatvedelmi.html">Adatkezelés</a>
+</footer>
+
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+
+<!-- SÜTIKEZELÉS ÉS MÉRŐKÓDOK — a Meta Pixel és a Google-címke KIZÁRÓLAG a
+     látogató hozzájárulása után töltődik be (GDPR/ePrivacy). A döntés a
+     böngészőben tárolódik; a "nb-cookie-ujra" azonosítójú linkkel újranyitható. -->
+<script>
+(function () {
+  var KULCS = "nb-consent-v1";
+
+  /* A mérési események a hozzájárulás ELŐTT is a dataLayerbe kerülnek. Ez így
+     helyes: elutasításnál a GTM be sem töltődik, tehát adat sehova nem megy. */
+  window.nbEsemeny = function (nev, adat) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: nev }, adat || {}));
+  };
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (t) window.nbEsemeny("telefon_kattintas");
+  });
+
+  function betoltMerokodok() {
+    /* Consent Mode v2 — a GTM betöltése ELŐTT kell megadni, különben a
+       hozzájárulásfüggő címkék nem tüzelnek */
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.gtag = window.gtag || gtag;
+    gtag("consent", "default", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+
+    /* Google Tag Manager — az AW-608909420 címke és a Conversion Linker innen
+       tölt. Hardkódolt gtag.js NEM kerülhet vissza az oldalra: duplán mérne. */
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});
+    var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";
+    j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;
+    f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-5Z6X8WM8");
+
+    /* Meta Pixel */
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,"script",
+    "https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init", "1662235363917869");
+    fbq("track", "PageView");
+  }
+
+  var SZOVEG = {
+    hu: { t: "Sütiket használunk, hogy mérhessük hirdetéseink eredményességét (Meta, Google). Ezek csak a hozzájárulásoddal futnak — elutasítás esetén semmilyen mérőkód nem töltődik be.", i: "Elfogadom", n: "Elutasítom", r: "Részletek: adatkezelési tájékoztató" },
+    en: { t: "We use cookies to measure our advertising (Meta, Google). They only run with your consent — if you decline, no tracking code is loaded.", i: "Accept", n: "Decline", r: "Details: privacy notice" },
+    de: { t: "Wir verwenden Cookies zur Messung unserer Werbung (Meta, Google). Sie laufen nur mit Ihrer Einwilligung — bei Ablehnung wird kein Tracking geladen.", i: "Akzeptieren", n: "Ablehnen", r: "Details: Datenschutzhinweis" }
+  };
+
+  function bannerMutat() {
+    var ny = SZOVEG[(window.LANG && SZOVEG[window.LANG]) ? window.LANG : "hu"];
+    var stilus = document.createElement("style");
+    stilus.textContent =
+      ".nb-cookie{position:fixed;left:0;right:0;bottom:0;z-index:300;background:rgba(20,17,12,.97);border-top:1px solid rgba(201,161,92,.45);padding:18px 22px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;font-family:'Inter',sans-serif;}" +
+      ".nb-cookie p{margin:0;max-width:640px;font-size:13px;line-height:1.6;color:#d9d0bd;font-weight:300;}" +
+      ".nb-cookie .nb-gombok{display:flex;gap:12px;flex:none;}" +
+      ".nb-cookie button{font-family:'Inter',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:12px 24px;cursor:pointer;transition:all .3s;}" +
+      ".nb-cookie .nb-igen{background:#c9a15c;border:1px solid #c9a15c;color:#14110c;}" +
+      ".nb-cookie .nb-igen:hover{background:#d9b26d;}" +
+      ".nb-cookie .nb-nem{background:none;border:1px solid rgba(201,161,92,.45);color:#f2ead9;}" +
+      ".nb-cookie .nb-nem:hover{border-color:#c9a15c;color:#c9a15c;}" +
+      "@media (max-width:640px){.nb-cookie{flex-direction:column;align-items:stretch;text-align:center;}.nb-cookie .nb-gombok{justify-content:center;}}";
+    document.head.appendChild(stilus);
+    var sav = document.createElement("div");
+    sav.className = "nb-cookie";
+    sav.setAttribute("role", "dialog");
+    sav.setAttribute("aria-label", "Sütikezelés");
+    sav.innerHTML = "<p>" + ny.t + " <a href=\"/adatvedelmi.html\" style=\"color:#c9a15c\">" + ny.r + "</a></p><div class=\"nb-gombok\"><button type=\"button\" class=\"nb-nem\">" + ny.n + "</button><button type=\"button\" class=\"nb-igen\">" + ny.i + "</button></div>";
+    document.body.appendChild(sav);
+    sav.querySelector(".nb-igen").addEventListener("click", function () {
+      try { localStorage.setItem(KULCS, "igen"); } catch (e) {}
+      sav.remove();
+      betoltMerokodok();
+    });
+    sav.querySelector(".nb-nem").addEventListener("click", function () {
+      try { localStorage.setItem(KULCS, "nem"); } catch (e) {}
+      sav.remove();
+    });
+  }
+
+  /* A lábléc "Süti-beállítások" linkje újranyitja a bannert */
+  document.addEventListener("click", function (e) {
+    var ujra = e.target.closest("#nb-cookie-ujra");
+    if (!ujra) return;
+    e.preventDefault();
+    try { localStorage.removeItem(KULCS); } catch (er) {}
+    if (!document.querySelector(".nb-cookie")) bannerMutat();
+  });
+
+  var dontes = null;
+  try { dontes = localStorage.getItem(KULCS); } catch (e) {}
+  if (dontes === "igen") betoltMerokodok();
+  else if (dontes !== "nem") {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bannerMutat);
+    else bannerMutat();
+  }
+})();
+</script>
+</body>
+</html>
