@@ -1,0 +1,229 @@
+# Next Bistro — admin felület (Pages CMS, https://app.pagescms.org)
+# Itt van leírva, hogy az adminban mit és milyen mezőkkel lehet szerkeszteni.
+# Minden mentés után a GitHub Actions újraépíti és kiteszi az oldalt (1–2 perc).
+
+media:
+  input: src/file
+  output: /file
+
+components:
+  tetel:
+    label: Tétel
+    type: object
+    fields:
+      - name: nev
+        label: Név
+        type: string
+        required: true
+      - name: vega
+        label: Vegetáriánus (Vega jelölés)
+        type: boolean
+      - name: ar
+        label: Ár
+        type: string
+        description: 'Ahogy az oldalon megjelenjen, pl. "4.690 Ft", "4.990 Ft / 100 g", "+3.500 Ft". Üresen hagyva nincs ár.'
+      - name: kategoria
+        label: Fogás típusa (csak szezonális ajánlatnál)
+        type: string
+        description: 'Pl. "Előétel" — a leírás elé kerül. Általában üres.'
+      - name: leiras
+        label: Leírás (magyar)
+        type: text
+      - name: angol
+        label: Angol név / leírás
+        type: text
+      - name: feltetek
+        label: Feltétként kérhető
+        type: object
+        list: true
+        fields:
+          - name: nev
+            label: Feltét neve (a „+” jel magától elé kerül)
+            type: string
+          - name: ar
+            label: Ár
+            type: string
+          - name: angol
+            label: Angolul
+            type: string
+
+  szekcio:
+    label: Szekció
+    type: object
+    fields:
+      - name: id
+        label: Azonosító (a #horgony-link, ékezet és szóköz nélkül)
+        type: string
+        required: true
+      - name: menupont
+        label: Felirat a felső kategóriasávban
+        type: string
+      - name: cim
+        label: Cím — normál betűs része
+        type: string
+        description: 'A cím két részből áll: pl. "Elő" + "ételek". Ha két külön szóról van szó ("Levesek " + "& saláták"), az első rész végére tegyél szóközt.'
+      - name: cim_kiemelt
+        label: Cím — dőlt, arany része
+        type: string
+      - name: megjegyzes
+        label: Megjegyzés a cím alatt
+        type: text
+      - name: ket_oszlop
+        label: Két oszlopban
+        type: boolean
+      - name: tetelek
+        label: Tételek
+        component: tetel
+        list: true
+      - name: zaro_megjegyzes
+        label: Megjegyzés a tételek után
+        type: text
+      - name: alblokkok
+        label: Alblokkok (kisebb cím a szekción belül, pl. „Étkezés után”)
+        type: object
+        list: true
+        fields:
+          - name: cim
+            label: Cím — normál betűs része
+            type: string
+          - name: cim_kiemelt
+            label: Cím — dőlt, arany része
+            type: string
+          - name: tetelek
+            label: Tételek
+            component: tetel
+            list: true
+          - name: zaro_megjegyzes
+            label: Megjegyzés a tételek után
+            type: text
+
+content:
+  - name: szezonalis
+    label: Szezonális ajánlat
+    type: file
+    path: src/_data/szezonalis.json
+    fields:
+      - name: pdf
+        label: PDF
+        type: file
+        description: Az étlap elején és a Szezonális oldalon is ez a kínálat jelenik meg.
+      - name: tetelek
+        label: Tételek
+        component: tetel
+        list: true
+
+  - name: etlap
+    label: Étlap (à la carte)
+    type: file
+    path: src/_data/etlap.json
+    fields:
+      - name: pdf
+        label: PDF étlap
+        type: file
+      - name: szekciok
+        label: Szekciók
+        description: A szezonális ajánlat külön menüpontban szerkeszthető, az étlap elejére magától bekerül.
+        component: szekcio
+        list: true
+
+  - name: trilogia
+    label: Bistro Trilógia
+    type: file
+    path: src/_data/trilogia.json
+    fields:
+      - name: ar
+        label: Ár (Ft, csak szám)
+        type: number
+        required: true
+      - name: pdf
+        label: PDF
+        type: file
+      - name: fogasok
+        label: Fogások
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Azonosító
+            type: string
+          - name: cim
+            label: Cím — normál betűs része
+            type: string
+          - name: cim_kiemelt
+            label: Cím — dőlt, arany része
+            type: string
+          - name: angol
+            label: Angolul
+            type: string
+          - name: tetelek
+            label: Tételek
+            component: tetel
+            list: true
+
+  - name: reggeli
+    label: Reggeli
+    type: file
+    path: src/_data/reggeli.json
+    fields:
+      - name: pdf
+        label: PDF
+        type: file
+      - name: tetelek
+        label: Tételek
+        component: tetel
+        list: true
+
+  - name: borlap
+    label: Borlap
+    type: file
+    path: src/_data/borlap.json
+    fields:
+      - name: pdf
+        label: PDF borlap
+        type: file
+      - name: szekciok
+        label: Szekciók
+        description: 'Ár: "palackár / pohárár Ft", pl. "8.900 / 1.780 Ft". A leírás mezőbe a borvidék kerül.'
+        component: szekcio
+        list: true
+
+  - name: nyitvatartas
+    label: Nyitvatartás
+    type: file
+    path: src/_data/nyitvatartas.json
+    fields:
+      - name: napok
+        label: Napok (hétfőtől vasárnapig, a sorrendet ne változtasd)
+        type: object
+        list: { min: 7, max: 7 }
+        fields:
+          - name: nap
+            label: Nap
+            type: string
+            readonly: true
+          - name: nyitva
+            label: Nyitva
+            type: boolean
+          - name: nyit
+            label: Nyitás (pl. 08:30)
+            type: string
+          - name: zar
+            label: Zárás (pl. 22:00, éjfél = 24:00)
+            type: string
+
+  - name: menufotok
+    label: Menüfotók (/menu/ lapozó)
+    type: file
+    path: src/_data/menufotok.json
+    fields:
+      - name: fotok
+        label: Fotók (a nyomtatott étlap sorrendjében)
+        type: object
+        list: true
+        fields:
+          - name: kep
+            label: Kép
+            type: image
+          - name: nev
+            label: Étel neve
+            type: string
