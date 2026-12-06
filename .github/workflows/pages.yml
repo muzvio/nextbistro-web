@@ -1,0 +1,52 @@
+# Az oldal építése és kitétele a GitHub Pagesre — minden mentés (push) után magától fut.
+#
+# Üzemmód: a repó Settings → Secrets and variables → Actions → Variables alatt
+# a SITE_MODE változó. Ha nincs megadva vagy "teszt": noindex mindenhol (tesztpéldány).
+# Élesítéskor (amikor a nextbistro.hu már ide mutat) SITE_MODE = "elo".
+name: Oldal kitétele
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # a sitemap dátumaihoz kell a teljes előzmény
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm ci
+      - run: npx @11ty/eleventy
+        env:
+          SITE_MODE: ${{ vars.SITE_MODE || 'teszt' }}
+          PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
